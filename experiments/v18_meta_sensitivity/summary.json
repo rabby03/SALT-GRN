@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "n_genes_all_cohorts": 29923,
+    "n_cohorts": 10,
+    "cohorts": [
+      "disc:BRRIdhan 29",
+      "disc:Banikat",
+      "disc:IR58",
+      "disc:Nipponbare",
+      "disc:PSBRc50",
+      "disc:Pokkali",
+      "val:FL478",
+      "val:Hassawi",
+      "val:IR29",
+      "val:Nonabokra"
+    ],
+    "n_meta_FDR05": 4220,
+    "candidates": {
+      "Os01g0642200": {
+        "meta_log2FC": -1.1345725435981981,
+        "meta_FDR": 0.01680839420959448,
+        "rank_by_p_all": 2613,
+        "n_meta_FDR05": 4220,
+        "frac_of_meta_sig_by_p": null
+      },
+      "Os02g0612900": {
+        "meta_log2FC": 1.1977016072878353,
+        "meta_FDR": 0.00032445324686262885,
+        "rank_by_p_all": 584,
+        "n_meta_FDR05": 4220,
+        "frac_of_meta_sig_by_p": null
+      },
+      "Os08g0133100": {
+        "meta_log2FC": 1.0758925414847071,
+        "meta_FDR": 0.0008746391123650282,
+        "rank_by_p_all": 821,
+        "n_meta_FDR05": 4220,
+        "frac_of_meta_sig_by_p": null
+      },
+      "Os01g0759200": {
+        "meta_log2FC": -0.052058851732191234,
+        "meta_FDR": 0.8687485716186999,
+        "rank_by_p_all": 24785,
+        "n_meta_FDR05": 4220,
+        "frac_of_meta_sig_by_p": null
+      }
+    },
+    "cultivated_only_discovery_vs_validation_pearson_r": 0.7206808010351805,
+    "spearman_rho": 0.643818241096652
+  },
+  "weight_sensitivity": {
+    "original_weights": {
+      "top20_overlap_with_original": 20,
+      "tier1_ranks": {
+        "Os01g0642200": 14,
+        "Os02g0612900": 18,
+        "Os08g0133100": 19
+      }
+    },
+    "equal_weights": {
+      "top20_overlap_with_original": 14,
+      "tier1_ranks": {
+        "Os01g0642200": 24,
+        "Os02g0612900": 31,
+        "Os08g0133100": 33
+      }
+    },
+    "DE_only": {
+      "top20_overlap_with_original": 9,
+      "tier1_ranks": {
+        "Os01g0642200": 5,
+        "Os02g0612900": 8,
+        "Os08g0133100": 9
+      }
+    },
+    "path_only": {
+      "top20_overlap_with_original": 8,
+      "tier1_ranks": {
+        "Os01g0642200": 116,
+        "Os02g0612900": 122,
+        "Os08g0133100": 119
+      }
+    },
+    "no_DE_renormalised": {
+      "top20_overlap_with_original": 7,
+      "tier1_ranks": {
+        "Os01g0642200": 116,
+        "Os02g0612900": 122,
+        "Os08g0133100": 119
+      }
+    }
+  },
+  "prevalence_normalised_AUPRC_lift_mean_sd": {
+    "hetero_rgcn_trees": {
+      "hetero_rgcn": [
+        0.4280843090480972,
+        0.10600474918239713
+      ],
+      "hist_gradient_boosting": [
+        0.5396617547237929,
+        0.13739204406307148
+      ],
+      "random_forest": [
+        0.4820456910068442,
+        0.11278321433132636
+      ],
+      "xgboost": [
+        0.5407477830584371,
+        0.11076099039062046
+      ]
+    },
+    "hgt_perrel": {
+      "hgt": [
+        0.5320166806923988,
+        0.12178935177055226
+      ]
+    },
+    "hgt_joint": {
+      "hgt_joint": [
+        0.5669071012371111,
+        0.1894708115267022
+      ]
+    },
+    "ggnn": {
+      "ggnn": [
+        0.49321807473265783,
+        0.14957218443994455
+      ]
+    }
+  },
+  "note": "DL random-effects meta across 6 cultivated discovery + 4 validation cohorts (genes present in all). Lift=(AUPRC-prev)/(1-prev) per split, reverse-excluded."
+}
