@@ -1,6 +1,6 @@
 {
   "release": "SALT-GRN 1.0.0",
-  "generated_at": "2026-12-13T08:28:25.012189+00:00",
+  "generated_at": "2026-12-13T08:56:54.189289+00:00",
   "python": "3.13.12",
   "libraries": {
     "numpy": "2.4.5",
@@ -108,5 +108,34 @@
     "config/config.yaml",
     "config/datasets.yaml",
     "config/thresholds.yaml"
-  ]
+  ],
+  "improvement_experiments_v2": {
+    "scripts": [
+      "experiments/v2_strict_splits.py",
+      "experiments/v2_coverage_tf.py",
+      "experiments/v2_coverage_recovery.py",
+      "experiments/v2_candidates.py",
+      "experiments/v2_deliverables.py",
+      "experiments/leakage_splits.py",
+      "experiments/pu_analysis.py",
+      "experiments/multiseed_eval.py",
+      "experiments/candidate_evidence_v2.py"
+    ],
+    "deliverables": [
+      "experiments/v2/research_audit.md",
+      "experiments/v2/leakage_audit.md",
+      "experiments/v2/tf_mapping_report.md",
+      "experiments/v2/candidate_evidence_report.md",
+      "experiments/v2/evaluation_comparison.csv",
+      "experiments/v2/candidate_ranking.csv",
+      "experiments/v2/figures/candidate_modules_v2.pdf"
+    ],
+    "original_outputs_preserved": true,
+    "paper_files_local_only": [
+      "paper-elsevier/",
+      "sn-article-template/",
+      "els-cas-templates(2)/",
+      "reports/final_report/manuscript_draft.md"
+    ]
+  }
 }
