@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-13",
+  "parent_versions_preserved": [
+    "v1.2.0",
+    "v1.3.0",
+    "experiments/v3",
+    "experiments/v4"
+  ],
+  "scripts": [
+    "experiments/v5_experiments.py"
+  ],
+  "seeds": {
+    "splits": [
+      42,
+      43,
+      44
+    ],
+    "inner_validation": 123,
+    "gnn_model_seed": "split-matched"
+  },
+  "pu_labels": "unchanged (protein_association_experimental positives; all else unlabeled)",
+  "r3_executed": false,
+  "manuscript_modified": false,
+  "outputs": [
+    "feature_entanglement_results.csv",
+    "inductive_results.csv",
+    "statistical_results.json",
+    "hyperparameter_selection_audit.md",
+    "final_audit_report.md",
+    "predictions/ (inductive per split)"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "selected_config": "mid_h64_lr2e-3_ep150",
+  "inner_val_AUROC_PU": 0.9327998693557605,
+  "early_stop_best_epoch": 149,
+  "early_stop_inner_val_AUROC": 0.9786274189597454,
+  "outer_test_AUROC_PU": 0.9362269309637731,
+  "outer_test_AUPRC_PU": 0.4665684767980123,
+  "protocol": "selection on inner-validation only (seed123, inside split42 train); outer test (split42 test) evaluated once with selected config + early-stop snapshot",
+  "prior_procedure_audit": "v1 sweep selected h128 config by split42 OUTER test AUROC (gnn_tuning_sweep.csv); STRING 0.7 threshold and DE FDR 0.05 were a-priori, not test-tuned."
+}

@@ -1,0 +1,82 @@
+{
+  "feature_entanglement_RF_mean_over_splits": {
+    "1_original": {
+      "AUROC_mean": 0.9597,
+      "AUROC_sd": 0.0165,
+      "AUPRC_mean": 0.5603,
+      "AUPRC_sd": 0.1288
+    },
+    "2_minus_n_string_edges": {
+      "AUROC_mean": 0.966,
+      "AUROC_sd": 0.0104,
+      "AUPRC_mean": 0.6107,
+      "AUPRC_sd": 0.1306
+    },
+    "3_minus_direct_string": {
+      "AUROC_mean": 0.9474,
+      "AUROC_sd": 0.0202,
+      "AUPRC_mean": 0.4505,
+      "AUPRC_sd": 0.1736
+    },
+    "4_minus_label_defining": {
+      "AUROC_mean": 0.865,
+      "AUROC_sd": 0.0311,
+      "AUPRC_mean": 0.2042,
+      "AUPRC_sd": 0.0485
+    },
+    "5_non_string_only": {
+      "AUROC_mean": 0.865,
+      "AUROC_sd": 0.0311,
+      "AUPRC_mean": 0.2042,
+      "AUPRC_sd": 0.0485
+    }
+  },
+  "note_RF_configs_4_and_5_identical_feature_sets": "Config 4 (drop 5) and Config 5 (keep non-STRING 9) have identical RF feature sets by construction; they differ only for GNN graph-edge exclusion.",
+  "inductive_vs_transductive": [
+    {
+      "split_seed": 42,
+      "AUROC_PU": 0.9439,
+      "AUPRC_PU": 0.5618,
+      "transductive_AUROC_PU": 0.948,
+      "paired_diff_ind_minus_trans": -0.0041,
+      "diff_CI_lo": -0.0155,
+      "diff_CI_hi": 0.0043
+    },
+    {
+      "split_seed": 43,
+      "AUROC_PU": 0.9236,
+      "AUPRC_PU": 0.3482,
+      "transductive_AUROC_PU": 0.9248,
+      "paired_diff_ind_minus_trans": -0.0012,
+      "diff_CI_lo": -0.0048,
+      "diff_CI_hi": 0.0057
+    },
+    {
+      "split_seed": 44,
+      "AUROC_PU": 0.9617,
+      "AUPRC_PU": 0.5157,
+      "transductive_AUROC_PU": 0.9788,
+      "paired_diff_ind_minus_trans": -0.017,
+      "diff_CI_lo": -0.079,
+      "diff_CI_hi": 0.0027
+    }
+  ],
+  "inner_selection": {
+    "selected_config": "mid_h64_lr2e-3_ep150",
+    "inner_val_AUROC_PU": 0.9327998693557605,
+    "early_stop_best_epoch": 149,
+    "early_stop_inner_val_AUROC": 0.9786274189597454,
+    "outer_test_AUROC_PU": 0.9362269309637731,
+    "outer_test_AUPRC_PU": 0.4665684767980123,
+    "protocol": "selection on inner-validation only (seed123, inside split42 train); outer test (split42 test) evaluated once with selected config + early-stop snapshot",
+    "prior_procedure_audit": "v1 sweep selected h128 config by split42 OUTER test AUROC (gnn_tuning_sweep.csv); STRING 0.7 threshold and DE FDR 0.05 were a-priori, not test-tuned."
+  },
+  "single_feature_AUROC_vs_label": {
+    "n_string_edges": 0.935,
+    "n_distinct_rel_types": 0.931,
+    "fraction_directed_edges": 0.9,
+    "mean_edge_confidence": 0.618,
+    "path_length": 0.734
+  },
+  "exploratory_vs_confirmatory": "Configs 1-5 ladder + inductive comparison = confirmatory re-evaluation of pre-registered hypotheses in experiment_design.md; inner-val selection protocol is confirmatory for the selected config; sweep-derived tuned config remains exploratory-selected (now bounded by nested result)."
+}
