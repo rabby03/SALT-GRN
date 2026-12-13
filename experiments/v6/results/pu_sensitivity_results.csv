@@ -1,0 +1,11 @@
+analysis,value,ci_lo,ci_hi,note
+elkan_noto_c_estimate,0.6852653399668325,0.6499108623548923,0.7232392205638475,"bootstrap over CV positive predictions; SCAR assumed (doubtful, see audit)"
+implied_prevalence_at_c_lo,0.09847504282064448,,,P(y=1)=P(s=1)/c at CI bound
+implied_prevalence_at_c_hi,0.0884907761917346,,,P(y=1)=P(s=1)/c at CI bound
+observed_positive_rate,0.064,,,256/4000 paths
+prevalence_if_c=0.50,0.128,,,"monotonic PU recalibration does not change ranking metrics (AUROC/AUPRC invariant to prior rescaling of scores); affects only probability interpretation, which is not claimed"
+prevalence_if_c=0.69,0.09339447987125347,,,"monotonic PU recalibration does not change ranking metrics (AUROC/AUPRC invariant to prior rescaling of scores); affects only probability interpretation, which is not claimed"
+prevalence_if_c=0.85,0.07529411764705883,,,"monotonic PU recalibration does not change ranking metrics (AUROC/AUPRC invariant to prior rescaling of scores); affects only probability interpretation, which is not claimed"
+label_sensitivity:strict_exp90,1.0,,,n_positive=256; AUROC on original labels=0.965
+label_sensitivity:exp_len_le3,0.439742791927682,,,n_positive=45; AUROC on original labels=0.545
+label_sensitivity:drop_bottom10pct_unlabeled,0.0407292086416223,,,n_positive=256; AUROC on original labels=0.827

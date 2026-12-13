@@ -1,0 +1,16 @@
+claim,manuscript_location,source_artifact,verified_value,status,correction
+"Graph 1,135 nodes / 1,575 edges (7 types)",results §Graph; Abstract,data/networks/heterogeneous_graph_edges.csv (recomputed),1135/1575 exact,verified,none
+"712 STRING PPI, 213 experimental-channel",Results §Graph,edges CSV by type/category,712 / 213 exact,verified,none
+Paths 4000 = 256 exp + 866 comp + 2878 coexpr,Results §Graph,candidate_paths.json recomputed,256/866/2878 exact,verified (corrected from stale 520/3238),corrected in v3-final/v4 text
+43/250 seed sources covered,Abstract; Limitations,candidate_paths.json source set,43 exact; ceiling 164 at cap30000,verified,none
+305 pooled DE FDR genes,Results §DE,differential_expression.csv,305 exact,verified,none
+"XGBoost AUROC 0.965±0.008 / AUPR 0.605±0.083 (v4 paired, 3 splits)",Table 1; leakage text,experiments/v4/r1_paired_results.csv,mean 0.6047 sd 0.0831 (ddof1),"verified; 0.600/0.088 was older fixed-seed protocol (superseded, documented)",standardized to v4 paired
+RF AUPR 0.560±0.129 (v4 paired),Table 1,"r1_paired_results.csv [0.5376,0.4444,0.6990]",mean 0.5603 sd 0.1288,verified; table previously carried older-protocol 0.135,corrected to 0.129
+Six-split means (v6): HistGB AUPR 0.615 highest,v6 model comparison (new),experiments/v6/results/combined_6split_results.csv,HistGB 0.9614/0.6152; XGB 0.9614/0.5981; RF 0.9562/0.5670; GNN 0.9438/0.4759,"newly measured, confirmatory paired protocol",manuscript Table 1 updated to 6-split in v4 revision
+Inductive vs transductive diffs -0.004/-0.001/-0.017,Results §entanglement,experiments/v5/results/inductive_results.csv,exact,verified,none
+Reverse-path exclusion: GNN 0.952/0.547 vs RF 0.962/0.475,Results §leakage,experiments/v4/r2_results.csv,exact; RF matches v2 audit 0.9624/0.4746,verified,none
+"PU prior c=0.685 [0.650,0.723]",Results §leakage,experiments/v6/results/pu_sensitivity_results.csv (bootstrap),new CI this cycle,verified with SCAR caveat,added to limitations
+"Overlaps 69/108/117/174, p<=8e-83, concordance 1.00 conditioned",Results §replication; Table 2,cross_dataset_overlap_gse331250.csv recomputed v3,exact,verified with conditioning caveat,caveat added
+"Tier1: Os01g0642200 (3/4 sig), Os02g0612900 (3/4), Os08g0133100 (2/4)",Table 3; Discussion,candidate_evidence_v2.csv + DE tables,exact per-genotype values in dossier,verified,sig vs concordance columns separated
+CIPK30 salt positive control,older drafts,"EuropePMC hits PMID 42115526, 29225594","hits concern GWAS/virus, not salt tolerance",UNSUPPORTED as salt control,downgraded to family-level comparator everywhere
+Nested selection: inner h64 0.9328; outer 0.936/0.467; bias +0.012,Results §entanglement,experiments/v5/results/hyperparameter_selection.json,exact,verified,none

@@ -1,0 +1,11 @@
+statistic,value
+spearman_degree_vs_npaths_covered_only,0.6708327386970049
+spearman_degree_vs_max_model_score_covered_only,0.12350034325914552
+spearman_npaths_vs_max_model_score_covered_only,0.4685446838786002
+top20_median_degree,4.5
+all_seeds_median_degree,4.0
+mannwhitney_top20_vs_rest_p,0.2973289480842968
+n_sources_covered_cap4000_alpha,43.0
+n_sources_covered_cap4000_shuffled,44.0
+n_sources_covered_cap30000_ceiling,164.0
+n_paths_cap30000,15180.0

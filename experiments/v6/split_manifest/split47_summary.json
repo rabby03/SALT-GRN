@@ -1,0 +1,8 @@
+{
+  "split_seed": 47,
+  "n_train": 2969,
+  "n_test": 1031,
+  "n_test_positive": 40,
+  "n_test_source_genes": 11,
+  "source_overlap": []
+}

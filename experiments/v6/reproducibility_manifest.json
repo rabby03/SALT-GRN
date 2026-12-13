@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-13",
+  "version": "v6 experiments (additive; v1-v5 preserved)",
+  "python": "3.13.12",
+  "platform": "Linux-7.3.0-15-generic-x86_64-with-glibc2.44",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.4.5",
+  "pandas": "3.0.5",
+  "seeds": {
+    "outer_splits": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "inner_validation": 123,
+    "gnn_model_seed": "split-matched"
+  },
+  "pu_labels": "unchanged (protein_association_experimental positives; else unlabeled)",
+  "scripts": [
+    "experiments/v6_experiments.py",
+    "experiments/v6_analysis.py"
+  ],
+  "outputs": [
+    "experiments/v6/results/expanded_splits_45_47.csv",
+    "experiments/v6/results/combined_6split_results.csv",
+    "experiments/v6/results/paired_diffs_45_47.csv",
+    "experiments/v6/results/model_complexity.csv",
+    "experiments/v6/results/pu_sensitivity_results.csv",
+    "experiments/v6/results/hub_bias_results.csv",
+    "experiments/v6/results/traversal_sensitivity.csv",
+    "experiments/v6/results/candidate_evidence_matrix.csv",
+    "experiments/v6/paired_statistics.json",
+    "experiments/v6/claim_evidence_audit.csv"
+  ],
+  "manuscript": "paper-elsevier-v4/ (local-only, not in repo)",
+  "r3_executed": false
+}

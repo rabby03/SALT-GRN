@@ -1,0 +1,5 @@
+model,mean_train_time_s,mean_predict_time_s,parameter_count,complexity_note
+random_forest,0.8616666666666667,0.0644,,300 trees (sklearn defaults otherwise)
+xgboost,0.07066666666666667,0.0021,,200 trees depth4 (make_baselines)
+hist_gradient_boosting,0.18499999999999997,0.0037333333333333333,,sklearn defaults
+hetero_rgcn,12.916666666666666,,269058.0,state-dict tensor parameter count from best_model.pt (h128 tuned config)

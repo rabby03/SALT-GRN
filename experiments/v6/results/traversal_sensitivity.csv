@@ -1,0 +1,4 @@
+configuration,n_paths,n_sources,experimental_paths
+"v1 alphabetical, cap4000, depth<=5",4000,43,256
+"shuffled seed7, cap4000, depth<=5",4000,44,276
+"shuffled seed7, cap30000, depth<=5 (ceiling)",15180,164,955
