@@ -1,0 +1,12 @@
+{
+  "method": "Python reimplementation of limma fitFDist/squeezeVar (Smyth 2004); R limma unavailable (conda-forge unreachable)",
+  "residual_df": 30.0,
+  "estimated_prior_df_d0": 2.843709177290679,
+  "s0_squared": 0.42151042545528533,
+  "n_genes_common": 29923,
+  "n_pooled_FDR05_manuscript_d0eq6_median": 305,
+  "n_pooled_FDR05_limma_style_fitFDist": 364,
+  "n_overlap_FDR05": 296,
+  "pearson_neglog10p_manuscript_vs_limma_style": 0.9911329102428467,
+  "note": "Same expression matrix, cell-means design and contrasts; only variance moderation estimator differs (fixed d0=6 toward median vs estimated d0 toward s0^2)."
+}
