@@ -1,0 +1,7 @@
+config,spearman_vs_original,top20_overlap_vs_original,top50_overlap_vs_original,top100_overlap_vs_original
+original,1.0,20,50,100
+minus_n_string_edges,0.9096639292933724,14,45,89
+minus_direct_string,0.8972687537047944,4,16,62
+minus_label_defining,0.5320870786249244,4,9,42
+expression_only,0.14795070740033658,2,4,17
+expression_plus_coexpr,0.2934289021376304,5,17,35

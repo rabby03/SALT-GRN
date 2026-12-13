@@ -1,0 +1,6 @@
+{
+  "n_genes_meta_cultivated": 29923,
+  "n_meta_FDR05_cultivated": 9,
+  "median_I2_cultivated_pct": 0.0,
+  "note": "Fixed-effect IVW meta-analysis of per-genotype moderated-t log2FC/SE (cultivated genotypes only, n=6). n=3/group per genotype; heterogeneity estimates are descriptive with wide uncertainty. Cultivated-only pooled moderated-t (v7) gave 0 FDR genes; IVW meta-analysis is a second, complementary estimator - both reported, neither replaces the other."
+}
