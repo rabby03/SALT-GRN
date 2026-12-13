@@ -1,0 +1,36 @@
+{
+  "hgt_means": {
+    "gene_disjoint": {
+      "AUROC_PU": [
+        0.9550701252792955,
+        0.025587884148829062
+      ],
+      "AUPRC_PU": [
+        0.5926752138544366,
+        0.18163584956754217
+      ]
+    },
+    "gene_disjoint+reverse_exclusion": {
+      "AUROC_PU": [
+        0.9568004401701078,
+        0.023978906669091405
+      ],
+      "AUPRC_PU": [
+        0.5953432024121913,
+        0.1754947818355651
+      ]
+    }
+  },
+  "config": {
+    "hidden": 128,
+    "heads": 4,
+    "layers": 2,
+    "epochs": 150,
+    "lr": 0.002,
+    "wd": 0.0001,
+    "seed_protocol": "model seed = split seed 42-47",
+    "joint_softmax": true,
+    "use_attention_path_pooling": true
+  },
+  "note": "True HGT joint softmax over all incoming edges per destination/head (vs per-relation softmax in v11); path attention pooling ON (use_attention=True); edge confidence unused. Exploratory trial; report whichever way it falls."
+}
