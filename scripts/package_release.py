@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import numpy, pandas, scipy, sklearn, matplotlib, torch
 from utils import ROOT, now_iso, phase, phase_done
 
-EXCLUDE_PREFIXES = ("data/raw/", ".git", "__pycache__", "sn-article-template/", "els-cas-templates(2)/", "paper-elsevier/")  # paper files stay local-only, never in repo/release zip
+EXCLUDE_PREFIXES = ("data/raw/", ".git", "__pycache__", "sn-article-template/", "els-cas-templates(2)/", "paper-elsevier", "paper-elsevier-v2/", "paper-elsevier-v3/", "paper-elsevier-v4/")  # paper files stay local-only, never in repo/release zip
 EXCLUDE_FILES = {"reports/final_report/manuscript_draft.md"}
 KEY_ARTIFACTS = [
     "data/processed/dataset_manifest.json", "data/processed/differential_expression.csv",
