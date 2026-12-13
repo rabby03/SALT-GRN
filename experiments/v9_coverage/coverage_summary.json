@@ -1,0 +1,57 @@
+{
+ "n_seeds": 250,
+ "n_covered_v1": 43,
+ "n_uncovered_v1": 207,
+ "v1_config": "alphabetical DFS, depth<=5, global cap 4000 (config/thresholds.yaml)",
+ "traversal_sensitivity": [
+  {
+   "config": "v1 alphabetical cap4000",
+   "n_paths": 4000,
+   "n_sources": 43,
+   "experimental_paths": 256
+  },
+  {
+   "config": "shuffled seed7 cap4000",
+   "n_paths": 4000,
+   "n_sources": 44,
+   "experimental_paths": 276
+  },
+  {
+   "config": "shuffled seed7 cap30000 ceiling",
+   "n_paths": 15180,
+   "n_sources": 164,
+   "experimental_paths": 955
+  }
+ ],
+ "path_evidence_categories_v1": {
+  "computationally_supported": 866,
+  "protein_association_experimental": 256,
+  "coexpression_supported": 2878
+ },
+ "degree_pathcount_spearman_covered": 0.671,
+ "tier_x_covered_20gene_matrix": {
+  "Tier1_replicated_multi_genotype": {
+   "covered": 1,
+   "uncovered": 2
+  },
+  "Tier2_replicated_single_genotype": {
+   "covered": 0,
+   "uncovered": 2
+  },
+  "Tier3_direction_only": {
+   "covered": 6,
+   "uncovered": 4
+  },
+  "Tier4_insufficient_or_discordant": {
+   "covered": 5,
+   "uncovered": 0
+  }
+ },
+ "sources": [
+  "experiments/v6/results/graph_coverage.csv",
+  "experiments/v6/results/traversal_sensitivity.csv",
+  "experiments/v6/results/hub_bias_results.csv",
+  "experiments/v6/graph_coverage_analysis.md"
+ ],
+ "note": "v1 cap retained for primary analysis (balanced tractable PU set); zero paths = traversal/annotation artefact, never biological irrelevance."
+}
