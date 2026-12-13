@@ -1,0 +1,153 @@
+% SALT-GRN manuscript formatted with Springer Nature sn-jnl template (Scientific Reports style)
+\documentclass[pdflatex,sn-vancouver-num]{sn-jnl}% numbered Vancouver style (life-sciences); switch to journal-prescribed style before submission if required
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage[title]{appendix}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage{manyfoot}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algorithmicx}
+\usepackage{algpseudocode}
+\usepackage{listings}
+
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\raggedbottom
+
+\begin{document}
+
+\title{Causal Multi-Omics Graph Learning for Discovering Salt-Tolerance Gene Regulatory Networks in Bangladeshi Rice Varieties}
+
+%% Authors: to be completed before submission
+\author*[1]{\fnm{TBD} \sur{Author}}\email{tbd@example.org}
+
+\affil*[1]{\orgdiv{Department TBD}, \orgname{Institution TBD}, \orgaddress{\city{TBD}, \country{Bangladesh}}}
+
+\abstract{
+Salinity threatens rice production in coastal Bangladesh, yet the regulatory structure of tolerance remains unresolved. We processed the public transcriptome GSE79043 (46 samples, 8 genotypes including BRRI dhan29, 0/120 mM NaCl), integrated STRING protein associations with evidence channels, PlantTFDB transcription-factor families, KEGG pathways and co-expression into a provenance-aware heterogeneous graph (1,135 nodes; 1,575 edges), and discovered 4,000 candidate regulatory paths. A heterogeneous relational GCN path model trained under positive-unlabeled learning with gene-disjoint evaluation reached AUROC$_{\mathrm{PU}}$ 0.955 and AUPRC$_{\mathrm{PU}}$ 0.578, comparable to Random Forest (0.965/0.538). Genome-wide differential expression replicated strongly in the independent dataset GSE331250 (overlap hypergeometric $p \le 8\times10^{-83}$ in every genotype; direction concordance 1.00). Two novel candidates, Os01g0642200 and Os02g0612900, replicate at FDR $<0.05$ in three of four independent genotypes despite no prior salt literature; CIPK30 (Os01g0759200) serves as a literature positive control. All other candidates are graded hypotheses pending experimental validation.
+}
+
+\keywords{rice, salinity, gene regulatory network, graph neural network, Oryza sativa, Bangladesh, multi-omics}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+Rice feeds half the world's population, and salinity affects roughly one fifth of irrigated land, with the coastal zone of Bangladesh among the most exposed regions. Salt tolerance is polygenic and strongly genotype-dependent \cite{hossain2016}. Genome-wide transcriptional profiling of eight diverse genotypes (GSE79043) identified salt-responsive programs correlated with morpho-physiological tolerance traits \cite{hossain2016}, but which regulators drive which targets, through which intermediate proteins, remains largely unresolved. Differential expression alone does not imply regulation, co-expression does not imply direct targeting, and protein association does not imply regulatory causation. We therefore integrated transcriptomics with protein-interaction evidence (with per-channel provenance), transcription-factor families, pathway annotations and co-expression into a typed, provenance-aware heterogeneous graph; discovered candidate regulatory paths connecting regulators to salt-response genes and pathways; ranked paths with a positive-unlabeled (PU) graph model under gene-disjoint evaluation; screened causal hypotheses separately with a PC skeleton; validated candidates in an independent experiment (GSE331250); and graded every claim by evidence category.
+%TPX
+
+\section{Results}\label{sec:results}
+
+\subsection{Differential expression is genotype-dependent and underpowered per genotype}
+Moderated-$t$ analysis (variance shrinkage from the full genotype$\times$treatment factorial model; BH-FDR) identified 305 pooled salt-responsive genes in GSE79043. Per-genotype power at $n=3$ is low in cultivated rice (0--5 FDR genes per genotype) versus 1,052 in the wild relative \textit{Oryza latifolia}, a heterogeneity retained in all downstream per-genotype analyses (Fig.~\ref{fig:pca}, \ref{fig:volcano}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/pca_samples.pdf}
+\caption{Principal-component analysis of GSE79043 samples (29,923 genes). Genotype and treatment structure are visible; downstream DE is modelled per genotype accordingly.}
+\label{fig:pca}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/volcano_pokkali.pdf}
+\caption{Volcano plot for the tolerant extreme Pokkali (salt vs control, moderated $t$, BH-FDR).}
+\label{fig:volcano}
+\end{figure}
+
+\subsection{Heterogeneous graph and candidate regulatory paths}
+The integrated graph contains 1,135 nodes (830 proteins, 249 genes, 42 pathways, 8 genotypes, 2 conditions, 2 phenotypes, 1 tissue, 1 transcription factor) and 1,575 edges with per-edge provenance (712 STRING protein interactions, of which 213 carry experimental-channel support; 322 undirected co-expression edges; 76 KEGG memberships; 250 differential-expression associations). Directionality is asserted only where supported: STRING and co-expression edges are undirected, and no TF--target edges are fabricated (PlantRegMap was unreachable during this study and is recorded as a source failure). Graph traversal (2--5 edges, no repeated nodes) yielded 4,000 candidate paths, of which 256 are experimentally supported at protein-association level (PU positives), 520 computationally supported, and 3,238 co-expression-supported (Fig.~\ref{fig:module}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/candidate_module_network.pdf}
+\caption{Top candidate regulatory module (top 15 paths by model score). Node colours encode node type. Edges are evidence-annotated associations, not proven regulatory causation.}
+\label{fig:module}
+\end{figure}
+
+\subsection{Path-level model}
+Under PU training (experimentally supported paths vs unlabeled paths; unlabeled are not confirmed negatives) with gene-disjoint splits, the tuned heterogeneous R-GCN path model (hidden 128, lr 0.002, 150 epochs, 3-seed mean) achieved the performance in Table~\ref{tab:model}, comparable to Random Forest and above the original untuned configuration (0.918/0.257). Ablation showed STRING-derived evidence carries most signal (RF AUPRC$_{\mathrm{PU}}$ 0.538 $\rightarrow$ 0.255 without STRING features).
+
+\begin{table}[t]
+\caption{Positive-vs-unlabeled discrimination on the gene-disjoint test set (55 positive paths). Not true classification accuracy.}
+\label{tab:model}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Model & AUROC$_{\mathrm{PU}}$ & AUPRC$_{\mathrm{PU}}$ \\
+\midrule
+Logistic regression & 0.905 & 0.210 \\
+Random Forest & 0.965 & 0.538 \\
+HistGradientBoosting & 0.958 & 0.504 \\
+MLP & 0.947 & 0.358 \\
+XGBoost & 0.960 & 0.521 \\
+Hetero-RGCN path GNN (tuned) & 0.955 & 0.578 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/model_performance.pdf}
+\caption{Gene-disjoint positive-vs-unlabeled discrimination by model. Scores are rankings, not probabilities of biological truth.}
+\label{fig:model}
+\end{figure}
+
+\subsection{Independent replication in GSE331250}
+The independent experiment GSE331250 (FL478/Hassawi/Nonabokra/IR29; whole seedling, 0/120 mM NaCl, 48 h) replicated the pooled DE signal in every genotype with direction concordance 1.00 on all overlapping genes (Table~\ref{tab:replication}). At candidate level, 5/20 top regulators replicate at FDR $<0.05$ in $\ge$1 genotype; Os01g0642200 and Os02g0612900 replicate in 3/4 genotypes and, having no prior salt literature, are the highest-value novel candidates. Top model-ranked paths largely do not replicate at individual-gene FDR level and remain hypotheses.
+
+\begin{table}[t]
+\caption{Overlap between GSE79043 pooled DE (305 genes) and GSE331250 per-genotype DE (background 29,923 genes).}
+\label{tab:replication}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Genotype & DE genes & Overlap & Hypergeometric $p$ & Concordance \\
+\midrule
+FL478 & 228 & 69 & $8.1\times10^{-83}$ & 1.00 \\
+Hassawi & 608 & 108 & $1.9\times10^{-104}$ & 1.00 \\
+Nonabokra & 459 & 117 & $5.2\times10^{-134}$ & 1.00 \\
+IR29 & 1,693 & 174 & $2.3\times10^{-135}$ & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Causal screen}
+A PC skeleton on residualized expression of top pooled-DE genes gave 17 edges at $\alpha=0.01$ versus 2.6 mean edges under permutation ($\alpha$-sensitivity: 10/17/22 edges at $\alpha=0.001/0.01/0.05$). All edges are reported as undirected equivalence-class hypotheses; attention weights and associations were not interpreted as causality.
+
+\section{Discussion}\label{sec:discussion}
+Genome-wide salt DE replicates almost perfectly across two independent experiments, yet graph-model top paths concentrate on hub genes (e.g. Os01g0348600) whose own DE does not replicate at FDR level in the second experiment. Regulator-level replication is therefore the stronger cross-dataset evidence, and it prioritizes Os01g0642200 and Os02g0612900 --- both without prior salt literature --- alongside the known control CIPK30. Limitations include a single primary microarray dataset at $n=3$ per group, PU training without validated negatives, sparse TF annotation (1/250 seeds via the UniProt bridge), and an observational causal screen. A concrete experimental follow-up design (qRT-PCR time-course, Na$^{+}$/K$^{+}$ phenotyping, CRISPR perturbation, partner interaction validation) accompanies this work as a priority dossier; no wet-lab results are claimed here.
+
+\section{Methods}\label{sec:methods}
+GEO family-SOFT metadata were verified programmatically (two unrelated HL60 samples listed in GSE79043 were excluded and recorded). Agilent FeatureExtractor files were parsed (ProbeName/gProcessedSignal, control probes excluded), aggregated probe$\rightarrow$locus by median, log$_2$-transformed and quantile-normalized. DE used moderated $t$ statistics (empirical-Bayes-style variance shrinkage, prior df 6) with Benjamini--Hochberg FDR for per-genotype, pooled and interaction contrasts. STRING v12 (taxon 39947) partners were retrieved per seed gene with all evidence channels preserved; only the experimental channel $\ge0.7$ was treated as experimentally supported. PlantTFDB Osj TF families were bridged to seed genes via STRING UniProt accessions (direct LOC-id matching verified to fail); KEGG osa memberships were bridged via NCBI OSNPB-alias GeneIDs (verified 7/8 sampled seeds); GO annotations were obtained via QuickGO by UniProt accession. Candidate paths (2--5 edges) were generated by depth-first traversal with deduplication and per-source caps. The path model is a pure-PyTorch heterogeneous relational GCN with an attention path encoder, trained PU-style with gene-disjoint splits (3 seeds); baselines and feature/edge ablations are reported in Table~\ref{tab:model}. Causal screening used a PC skeleton (Fisher-$z$, conditioning $\le$2) on genotype/treatment-residualized expression with bootstrap stability and permutation controls. Novelty was assessed by Europe PMC searches per candidate with rule-based classes A--D (D = unvalidated hypothesis). GSE331250 was processed identically for independent validation. Software versions, seeds and artifact checksums are recorded in the release reproducibility manifest.
+
+\section*{Data availability}
+Source data are public: GSE79043 (PMID 27200040) and GSE331250 via NCBI GEO. Processed outputs, the heterogeneous graph, candidate paths and validation tables are included in the software release (see Code availability).
+
+\section*{Code availability}
+SALT-GRN v1.0.0 is archived at \url{https://github.com/rabby03/SALT-GRN} (release v1.0.0 and v1.1.0 with this manuscript) under the MIT licence for code; data remain subject to source-database terms.
+
+\section*{Declarations}
+\textbf{Ethics approval:} not applicable (public secondary data only). \textbf{Competing interests:} TBD by authors. \textbf{Author contributions:} TBD. \textbf{Funding:} TBD.
+
+\begin{thebibliography}{9}
+\bibitem{hossain2016}
+Hossain MR, Bassel GW, Pritchard J, Sharma GP, Ford-Lloyd BV (2016) Trait specific expression profiling of salt stress responsive genes in diverse rice genotypes as determined by modified significance analysis of microarrays. \textit{Frontiers in Plant Science} 7:567. PMID 27200040. DOI:10.3389/fpls.2016.00567. Dataset GSE79043.
+\bibitem{string}
+STRING database v12, \url{https://string-db.org} (Oryza sativa taxon 39947).
+\bibitem{planttfdb}
+PlantTFDB, \url{https://planttfdb.gao-lab.org} (Osj TF list).
+\bibitem{kegg}
+KEGG, \url{https://rest.kegg.jp} (osa pathways).
+\bibitem{quickgo}
+QuickGO / EBI GOA, \url{https://www.ebi.ac.uk/QuickGO}.
+\bibitem{europepmc}
+Europe PMC, \url{https://europepmc.org}.
+\end{thebibliography}
+
+\end{document}

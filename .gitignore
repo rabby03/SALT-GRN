@@ -9,3 +9,8 @@ SALT-GRN_release.zip
 # Large regenerable outputs (rebuild with: python3 -u main.py)
 data/processed/differential_expression.csv
 data/processed/gene_expression_matrix.csv
+
+*.aux
+*.log
+*.out
+*.synctex.gz
