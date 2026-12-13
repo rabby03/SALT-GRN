@@ -14,3 +14,6 @@ data/processed/gene_expression_matrix.csv
 *.log
 *.out
 *.synctex.gz
+
+# Paper/manuscript files: local only, do not push
+sn-article-template/

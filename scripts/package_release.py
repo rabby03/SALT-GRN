@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import numpy, pandas, scipy, sklearn, matplotlib, torch
 from utils import ROOT, now_iso, phase, phase_done
 
-EXCLUDE_PREFIXES = ("data/raw/", ".git", "__pycache__")
+EXCLUDE_PREFIXES = ("data/raw/", ".git", "__pycache__", "sn-article-template/")  # paper files stay local-only, never in repo/release zip
 KEY_ARTIFACTS = [
     "data/processed/dataset_manifest.json", "data/processed/differential_expression.csv",
     "data/processed/gene_expression_matrix.csv", "data/processed/sample_metadata.csv",
