@@ -1,0 +1,25 @@
+{
+  "probes": [
+    {
+      "source": "PlantRegMap regulatory network (attempt 1)",
+      "status": "failed",
+      "error": "fetch failed after 1 retries: https://plantregmap.cbi.pku.edu.cn/download/RegulatoryNetwork/Osa.regulatory_network.txt.gz :: HTTPSConnectionPool(host='plantregmap.cbi.pku.edu.cn', port=443): Max retries exceeded with url"
+    },
+    {
+      "source": "PlantRegMap download page (attempt 2)",
+      "status": "failed",
+      "error": "fetch failed after 1 retries: https://plantregmap.cbi.pku.edu.cn/download.php?species=Osa :: HTTPSConnectionPool(host='plantregmap.cbi.pku.edu.cn', port=443): Max retries exceeded with url: /download.php?species=Osa (Cau"
+    },
+    {
+      "source": "EuropePMC rice DAP-seq literature probe",
+      "status": "ok",
+      "hit_count": 1413,
+      "top_titles": [
+        "OsMYBR17 enhances thermotolerance in rice by activating OsLEA4 and reinforcing antioxidant defense.",
+        "The Fgk3-FgTup1-FgMsn2 Cascade Orchestrates Transcriptional Adaptation to Lithium Stress in Fusarium graminearum.",
+        "OsWRKY40 Coordinates Autophagy, ROS Homeostasis, and Natural Variation-Associated Cold Tolerance in Rice (&lt;i&gt;Oryza sativa&lt;/i&gt; L.)."
+      ]
+    }
+  ],
+  "conclusion": "No direct rice TF-target edge set was retrieved in this cycle (PlantRegMap unreachable; DAP-seq evidence not available as a ready TF-target table via these probes). TF family membership (1 seed via UniProt bridge; +4 via GO TF-activity, tested not adopted) is retained as annotation only. Network remains an evidence-integrated association network; no regulatory directionality invented."
+}

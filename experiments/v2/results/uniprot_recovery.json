@@ -1,0 +1,48 @@
+{
+  "unresolved_seeds": [
+    "Os01g0129300",
+    "Os01g0670200",
+    "Os01g0757100",
+    "Os01g0759500",
+    "Os02g0207300",
+    "Os02g0237300",
+    "Os02g0323900",
+    "Os02g0822700",
+    "Os03g0217600",
+    "Os03g0258700",
+    "Os03g0337100",
+    "Os03g0689200",
+    "Os03g0803300",
+    "Os03g0838200",
+    "Os04g0590600",
+    "Os05g0335100",
+    "Os05g0434100",
+    "Os06g0568800",
+    "Os06g0657300",
+    "Os06g0664500",
+    "Os07g0143500",
+    "Os07g0184000",
+    "Os07g0286100",
+    "Os07g0468800",
+    "Os08g0133100",
+    "Os09g0451900",
+    "Os09g0552200",
+    "Os10g0409500",
+    "Os11g0183200",
+    "Os11g0425900",
+    "Os12g0136500",
+    "Os12g0209900",
+    "Os12g0233700",
+    "Os12g0298800",
+    "Os12g0503600",
+    "osa-miR166i",
+    "osa-miR167d"
+  ],
+  "uniprot_gene_search_hits": {
+    "Os05g0335100": [
+      "B9FGY3"
+    ]
+  },
+  "n_recovered": 1,
+  "note": "Hits are candidate identifier mappings requiring verification before graph adoption (not adopted in v2 graph)."
+}

@@ -1,0 +1,29 @@
+stage,model_or_protocol,AUROC_PU,AUPRC_PU,note,AUROC_sd,AUPRC_sd
+v1_single_split42,logistic_regression,0.9045283663704716,0.2100992486138535,original pipeline (h64 GNN unless named),,
+v1_single_split42,random_forest,0.965029049897471,0.5376110580137831,original pipeline (h64 GNN unless named),,
+v1_single_split42,hist_gradient_boosting,0.9582023239917976,0.5035495274955024,original pipeline (h64 GNN unless named),,
+v1_single_split42,mlp,0.946701982228298,0.3583537702804397,original pipeline (h64 GNN unless named),,
+v1_single_split42,xgboost,0.959765892002734,0.5214413289914794,original pipeline (h64 GNN unless named),,
+v1_single_split42,hetero_rgcn_path_gnn_PU_mean_seeds,0.955462519936204,0.5784651868211,original pipeline (h64 GNN unless named),,
+v1_single_split42,gnn_ablation_no_string_edges,0.9558441558441558,0.5774718075759641,original pipeline (h64 GNN unless named),,
+v1_single_split42,rf_ablation_without_transcriptomics,0.9177118933697882,0.424165046441141,original pipeline (h64 GNN unless named),,
+v1_single_split42,rf_ablation_without_string,0.9262645249487356,0.254630870544402,original pipeline (h64 GNN unless named),,
+v1_single_split42,rf_ablation_without_topology,0.9679254955570744,0.5815891928697868,original pipeline (h64 GNN unless named),,
+v1_single_split42,rf_ablation_without_annotation,0.9634654818865344,0.5514045235731347,original pipeline (h64 GNN unless named),,
+v1_single_split42,rf_ablation_without_evidence,0.9280502392344498,0.2759363177047743,original pipeline (h64 GNN unless named),,
+v1_single_split42,rf_ablation_without_context,0.965029049897471,0.5376110580137831,original pipeline (h64 GNN unless named),,
+v2_multiseed_mean3splits,hist_gradient_boosting,0.9606895769845522,0.5573277734650587,gene-disjoint splits seeds 42-44,0.003794411275862738,0.05760299720683651
+v2_multiseed_mean3splits,logistic_regression,0.9171500594482626,0.261106880109503,gene-disjoint splits seeds 42-44,0.013137140204091988,0.0718717505330302
+v2_multiseed_mean3splits,mlp,0.9373169234204767,0.32711843882054736,gene-disjoint splits seeds 42-44,0.010785645513752934,0.044444891603040916
+v2_multiseed_mean3splits,random_forest,0.9594255912184163,0.5596237952786436,gene-disjoint splits seeds 42-44,0.016527835265233826,0.13450857579536374
+v2_multiseed_mean3splits,xgboost,0.9648781333496506,0.600473098031575,gene-disjoint splits seeds 42-44,0.008155014897089783,0.08777739130552567
+v2_gnn_variant_split42,hetero_rgcn_tuned,0.9473000683527,0.5273158110682981,tuned config unless named; differences within noise,,
+v2_gnn_variant_split42,homogeneous_gcn,0.9445488721804512,0.4950184029467578,tuned config unless named; differences within noise,,
+v2_gnn_variant_split42,no_path_attention,0.9539986329460014,0.5556136320970038,tuned config unless named; differences within noise,,
+v2_gnn_variant_split42,edge_confidence_weighted,0.9511790840738208,0.5532889210764724,tuned config unless named; differences within noise,,
+v2_gnn_variant_split42,no_string_edges,0.9558441558441558,0.5774718075759641,tuned config unless named; differences within noise,,
+v2_gnn_variant_split42,no_coexpr_edges,0.9471633629528364,0.4935967567564697,tuned config unless named; differences within noise,,
+v2_strict_split_RF,gene_plus_reverse_exclusion,0.956175112832946,0.5071832949715142,mean over 3 seeds; test positives per seed in strict_splits_rf.csv,0.01315607173832026,0.09132359677789009
+v2_strict_split_RF,protein_disjoint,,1.0,mean over 2 seeds; test positives per seed in strict_splits_rf.csv,,0.0
+v2_strict_split_RF,source_disjoint,0.9594255912184163,0.5596237952786436,mean over 3 seeds; test positives per seed in strict_splits_rf.csv,0.016527835265233826,0.13450857579536374
+v2_strict_split_RF,source_target_disjoint,0.9727976799623143,0.8090795393027331,mean over 3 seeds; test positives per seed in strict_splits_rf.csv,0.026575979550800075,0.17034010285101295

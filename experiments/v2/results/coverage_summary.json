@@ -1,0 +1,20 @@
+{
+  "n_seeds": 250,
+  "n_in_paths": 43,
+  "classification_counts": {
+    "no_STRING_partner_at_threshold": 102,
+    "traversal_restriction_cap_or_endpoint_rule": 52,
+    "covered_in_paths": 43,
+    "identifier_mapping_failure": 35,
+    "insufficient_graph_connectivity": 18
+  },
+  "max_alphabetical_index_with_paths": 61,
+  "note": "DFS hit the 4,000-path cap early in alphabetical source order; genes classified traversal_restriction have STRING partners and connectivity but were never reached / had no terminating paths within cap+endpoint rules.",
+  "mapping_success_rate_string": 0.852,
+  "per_database_coverage": {
+    "string_resolution": 0.852,
+    "string_partner_ge0.7": 0.392,
+    "kegg": 0.12,
+    "tf_annotation_any": 0.016
+  }
+}

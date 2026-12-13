@@ -70,6 +70,16 @@ references:
         "excluded_raw_downloads_note": "data/raw/** (GEO tars, extracted FE files, API cache) excluded from zip; re-download via URLs above; API cache regenerates automatically.",
         "checksums_sha256": checksums,
         "config_files": ["config/config.yaml", "config/datasets.yaml", "config/thresholds.yaml"],
+        "improvement_experiments_v2": {
+            "scripts": ["experiments/v2_strict_splits.py", "experiments/v2_coverage_tf.py", "experiments/v2_coverage_recovery.py",
+                        "experiments/v2_candidates.py", "experiments/v2_deliverables.py",
+                        "experiments/leakage_splits.py", "experiments/pu_analysis.py", "experiments/multiseed_eval.py", "experiments/candidate_evidence_v2.py"],
+            "deliverables": ["experiments/v2/research_audit.md", "experiments/v2/leakage_audit.md", "experiments/v2/tf_mapping_report.md",
+                             "experiments/v2/candidate_evidence_report.md", "experiments/v2/evaluation_comparison.csv",
+                             "experiments/v2/candidate_ranking.csv", "experiments/v2/figures/candidate_modules_v2.pdf"],
+            "original_outputs_preserved": True,
+            "paper_files_local_only": ["paper-elsevier/", "sn-article-template/", "els-cas-templates(2)/", "reports/final_report/manuscript_draft.md"],
+        },
     }
     (ROOT/"REPRODUCIBILITY_MANIFEST.json").write_text(json.dumps(manifest, indent=2))
     # zip

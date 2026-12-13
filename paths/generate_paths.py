@@ -24,7 +24,9 @@ def _adjacency(G):
             adj.setdefault(v, []).append((u, d))
     return adj
 
-def generate_paths(G, seed_genes, cfg):
+def generate_paths(G, seed_genes, cfg, shuffle_seed=None):
+    """shuffle_seed: if set, DFS source order is shuffled (seeded) so a global path
+    cap does not systematically exclude late-alphabetical sources (v2 coverage fix)."""
     adj = _adjacency(G)
     node_type = {n: d.get("node_type", "") for n, d in G["nodes"].items()}
     targets_ok = {"pathway", "biological_process"}
@@ -61,6 +63,9 @@ def generate_paths(G, seed_genes, cfg):
             visited.discard(nxt); node_path.pop(); edge_path.pop()
 
     seed_list = sorted(seeds)
+    if shuffle_seed is not None:
+        import random as _random
+        _random.Random(shuffle_seed).shuffle(seed_list)
     bar = Progress(len(seed_list), "path DFS per source gene")
     for s in seed_list:
         if s not in adj:

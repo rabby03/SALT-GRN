@@ -1,0 +1,11 @@
+{
+  "max_total": 30000,
+  "n_paths_after_conf_filter": 15180,
+  "n_sources_covered": 164,
+  "category_counts": {
+    "coexpression_supported": 11611,
+    "protein_association_experimental": 955,
+    "computationally_supported": 2614
+  },
+  "note": "per-source cap 60 retained; global cap raised 4000->30000 only to measure coverage ceiling; v1 paths unchanged"
+}

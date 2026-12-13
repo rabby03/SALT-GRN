@@ -1,0 +1,2 @@
+protocol,seed,status,n_train,n_test,n_excluded,n_train_positive,n_test_positive,AUROC_PU,AUPRC_PU
+source_target_disjoint_GNN,42,ok,2542,227,1231,132,22,0.9266075388026608,0.4171103723105377
