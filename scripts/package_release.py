@@ -7,6 +7,7 @@ import numpy, pandas, scipy, sklearn, matplotlib, torch
 from utils import ROOT, now_iso, phase, phase_done
 
 EXCLUDE_PREFIXES = ("data/raw/", ".git", "__pycache__", "sn-article-template/")  # paper files stay local-only, never in repo/release zip
+EXCLUDE_FILES = {"reports/final_report/manuscript_draft.md"}
 KEY_ARTIFACTS = [
     "data/processed/dataset_manifest.json", "data/processed/differential_expression.csv",
     "data/processed/gene_expression_matrix.csv", "data/processed/sample_metadata.csv",
@@ -79,6 +80,7 @@ references:
             if not p.is_file(): continue
             rel = str(p.relative_to(ROOT))
             if any(rel.startswith(x) for x in EXCLUDE_PREFIXES): continue
+            if rel in EXCLUDE_FILES: continue
             if "__pycache__" in rel or rel.endswith(".pyc"): continue
             if rel == "SALT-GRN_release.zip": continue
             z.write(p, f"SALT-GRN/{rel}"); n_inside += 1
