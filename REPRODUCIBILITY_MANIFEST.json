@@ -108,5 +108,35 @@
     "config/config.yaml",
     "config/datasets.yaml",
     "config/thresholds.yaml"
-  ]
+  ],
+  "improvement_experiments_v2": {
+    "added": "2026-12-13 audit cycle (experiments/)",
+    "scripts": [
+      "experiments/leakage_splits.py",
+      "experiments/pu_analysis.py",
+      "experiments/multiseed_eval.py",
+      "experiments/candidate_evidence_v2.py"
+    ],
+    "results": [
+      "experiments/results/leakage_splits_rf.csv",
+      "experiments/results/leakage_quantification.json",
+      "experiments/results/pu_prior_estimation.json",
+      "experiments/results/pu_label_sensitivity.csv",
+      "experiments/results/multiseed_baselines.csv",
+      "experiments/results/rf_ablations_multiseed.csv",
+      "experiments/results/gnn_variants.csv",
+      "experiments/results/bootstrap_ci.json",
+      "experiments/results/candidate_evidence_v2.csv",
+      "experiments/results/causal_hierarchy.csv",
+      "experiments/results/tf_go_test.json"
+    ],
+    "audit_report": "reports/AUDIT_REPORT.md",
+    "model_code_flags": {
+      "use_attention": "PathEncoder mean-pooling ablation",
+      "use_edge_confidence": "HeteroRGCN confidence-weighted messages",
+      "homogeneous": "single-relation GCN baseline in train_gnn"
+    },
+    "original_outputs_preserved": true,
+    "paper_files": "sn-article-template/ and manuscript_draft.md remain local-only (gitignored), not in repo or releases"
+  }
 }

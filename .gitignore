@@ -18,3 +18,4 @@ data/processed/gene_expression_matrix.csv
 # Paper/manuscript files: local only, do not push
 sn-article-template/
 reports/final_report/manuscript_draft.md
+els-cas-templates(2)/

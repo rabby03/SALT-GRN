@@ -22,7 +22,7 @@ class HeteroRGCN(nn.Module):
         self.self_loops = nn.ModuleList([nn.Linear(hidden_dim, hidden_dim) for _ in range(n_layers)])
         self.dropout = dropout
 
-    def forward(self, x, node_type_idx, edge_index, edge_type, rel_reverse_mask=None):
+    def forward(self, x, node_type_idx, edge_index, edge_type, rel_reverse_mask=None, edge_weight=None):
         h = F.relu(self.node_proj(x) + self.type_emb(node_type_idx))
         if edge_index.shape[1] > 0:
             src, dst = edge_index[0], edge_index[1]
@@ -41,10 +41,15 @@ class HeteroRGCN(nn.Module):
             agg = torch.zeros_like(h)
             deg = torch.zeros(h.shape[0], device=h.device)
             if src_all.shape[0]:
+                w_all = edge_weight
+                if w_all is not None and rev:
+                    w_all = torch.cat([edge_weight, edge_weight[rev_mask]])
                 for ri, lin in enumerate(rel_linears):
                     m = (et_all == ri)
                     if m.any():
                         msg = lin(h[src_all[m]])
+                        if w_all is not None:  # evidence-confidence-aware weighting (ablatable)
+                            msg = msg * w_all[m].unsqueeze(1)
                         agg.index_add_(0, dst_all[m], msg)
                         deg.index_add_(0, dst_all[m], torch.ones(m.sum(), device=h.device))
             deg = deg.clamp(min=1).unsqueeze(1)

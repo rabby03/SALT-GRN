@@ -1,0 +1,7 @@
+{
+  "elkan_noto_c_P_s_given_y": 0.6841293532338308,
+  "observed_positive_rate_P_s": 0.064,
+  "estimated_true_prevalence_P_y_SCAR": 0.09354956003199767,
+  "assumption": "SCAR (selected completely at random): labeled positives are a uniform sample of true positives",
+  "caveat": "SCAR is doubtful here (experimental detection is biased toward well-studied proteins) - estimate is a lower-bound-style diagnostic, not ground truth."
+}

@@ -1,0 +1,7 @@
+{
+  "rf_AUROC_bootCI": [
+    0.9499491007636888,
+    0.9788909881530992
+  ],
+  "note": "1000 bootstrap resamples of gene-disjoint test (split42); PU labels - CI reflects test sampling, not label validity"
+}

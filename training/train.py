@@ -30,9 +30,11 @@ def train_gnn(payload, paths, X_feat, y, tr_idx, te_idx, cfg, seed=42, exclude_r
     from graph.graph_export import NODE_TYPES
     node_type_idx = torch.tensor([NODE_TYPES.index(t) if t in NODE_TYPES else 0 for t in payload["node_types"]], dtype=torch.long)
     ei, et = payload["edge_index"], payload["edge_type"]
+    ew = payload.get("edge_confidence")
     if exclude_rels and ei.shape[1]:
         keep = torch.tensor([payload["relation_types"][t] not in exclude_rels for t in et.tolist()])
         ei, et = ei[:, keep], et[keep]
+        if ew is not None: ew = ew[keep]
     pidx, pmask, pet = pad_paths(paths, id2idx, rel2idx)
     X = torch.tensor(np.nan_to_num(np.asarray(X_feat, dtype=float), nan=0.0, posinf=0.0, neginf=0.0), dtype=torch.float32)
     # standardize features using train stats
@@ -40,14 +42,23 @@ def train_gnn(payload, paths, X_feat, y, tr_idx, te_idx, cfg, seed=42, exclude_r
     sd = torch.where(sd == 0, torch.ones_like(sd), sd)
     Xs = (X - mu) / sd
     y_t = torch.tensor(y, dtype=torch.float32)
+    homogeneous = bool(mcfg.get("homogeneous", False))
+    if homogeneous:  # single-relation GCN baseline (named as undirected rel so reverses are added)
+        et = torch.zeros_like(et)
+        pet = torch.zeros_like(pet)
+        rel_names = ["protein_interacts_with"]
+    else:
+        rel_names = payload["relation_types"]
     model = PathGNN(payload["node_features"].shape[1], mcfg["hidden_dim"], X.shape[1],
-                    payload["relation_types"], path_hidden=mcfg["path_hidden_dim"])
+                    rel_names, path_hidden=mcfg["path_hidden_dim"],
+                    use_attention=bool(mcfg.get("use_attention", True)),
+                    use_edge_confidence=bool(mcfg.get("use_edge_confidence", False)))
     opt = torch.optim.AdamW(model.parameters(), lr=mcfg["lr"], weight_decay=mcfg["weight_decay"])
     hist = []
     tr_t = torch.tensor(tr_idx); te_t = torch.tensor(te_idx)
     def forward_batch(idx):
         return model(payload["node_features"], node_type_idx, ei, et,
-                     pidx[idx], pmask[idx], pet[idx], Xs[idx])
+                     pidx[idx], pmask[idx], pet[idx], Xs[idx], edge_weight=ew)
     bar = Progress(mcfg["epochs"], f"GNN training seed={seed} loss")
     for epoch in range(mcfg["epochs"]):
         model.train(); opt.zero_grad()
@@ -66,11 +77,11 @@ def train_gnn(payload, paths, X_feat, y, tr_idx, te_idx, cfg, seed=42, exclude_r
     with torch.no_grad():
         logit_tr, _, _ = forward_batch(tr_t)
         logit_te, attn, _ = forward_batch(te_t)
-        logit_all, _, _ = model(payload["node_features"], node_type_idx, ei, et, pidx, pmask, pet, Xs)
+        logit_all, _, _ = model(payload["node_features"], node_type_idx, ei, et, pidx, pmask, pet, Xs, edge_weight=ew)
     scores_all = torch.sigmoid(logit_all).numpy()
     metrics_te = ranking_metrics(y[te_idx], torch.sigmoid(logit_te).numpy())
     metrics_te.update(classify_metrics(y[te_idx], (torch.sigmoid(logit_te).numpy() > 0.5).astype(int)))
-    _, attn_all, _ = model(payload["node_features"], node_type_idx, ei, et, pidx, pmask, pet, Xs)
+    _, attn_all, _ = model(payload["node_features"], node_type_idx, ei, et, pidx, pmask, pet, Xs, edge_weight=ew)
     return {"model": model, "scores": scores_all, "test_metrics": metrics_te,
             "history": hist, "attention": attn_all.detach().numpy(), "feat_mu_sd": (mu, sd)}
 

@@ -1,0 +1,4 @@
+label_definition,n_positive,spearman_vs_original_scores,AUROC_PU_on_original_labels_test
+strict_exp90,256,1.0,0.965029049897471
+exp_len_le3,45,0.439742791927682,0.5450786056049214
+drop_bottom10pct_unlabeled,256,0.04072920864162238,0.8266917293233083

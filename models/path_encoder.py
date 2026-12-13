@@ -6,8 +6,9 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 class PathEncoder(nn.Module):
-    def __init__(self, hidden_dim, n_features, n_edge_types, dropout=0.3):
+    def __init__(self, hidden_dim, n_features, n_edge_types, dropout=0.3, use_attention=True):
         super().__init__()
+        self.use_attention = use_attention
         self.edge_emb = nn.Embedding(max(n_edge_types, 1), hidden_dim)
         self.attn = nn.Linear(hidden_dim, 1)
         self.feat_mlp = nn.Sequential(nn.Linear(n_features, hidden_dim), nn.ReLU(), nn.Dropout(dropout))
@@ -21,8 +22,13 @@ class PathEncoder(nn.Module):
             emb = emb[:, :-1] + eemb if eemb.shape[1] == emb.shape[1] - 1 else emb
         scores = self.attn(emb).squeeze(-1)
         scores = scores.masked_fill(~path_mask[:, :emb.shape[1]], -1e9)
-        w = torch.softmax(scores, dim=1)
-        pooled = (emb * w.unsqueeze(-1)).sum(dim=1)
+        if self.use_attention:
+            w = torch.softmax(scores, dim=1)
+            pooled = (emb * w.unsqueeze(-1)).sum(dim=1)
+        else:  # ablation: uniform mean pooling (attention weights are not explanations)
+            w = path_mask[:, :emb.shape[1]].float()
+            w = w / w.sum(dim=1, keepdim=True).clamp(min=1)
+            pooled = (emb * w.unsqueeze(-1)).sum(dim=1)
         feat = self.feat_mlp(path_features)
         logit = self.head(torch.cat([pooled, feat], dim=1)).squeeze(-1)
         return logit, w

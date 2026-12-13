@@ -1,0 +1,10 @@
+{
+  "tested": "GO TF-activity terms (GO:0003700, GO:0140110, GO:0001070/71/76, GO:0000981, GO:0030528, GO:1990837) in existing QuickGO annotations",
+  "seed_genes_with_TF_activity_GO": [
+    "Os05g0395600",
+    "Os06g0101800",
+    "Os07g0158500",
+    "Os11g0658700"
+  ],
+  "verdict": "Marginal gain (4 genes vs 1 via UniProt bridge); NOT adopted into graph to preserve original experiment. Documented as future annotation source."
+}

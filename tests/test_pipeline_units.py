@@ -62,6 +62,25 @@ def test_graph_no_coexpression_direction():
     ce = edges[edges.relationship_type == "coexpressed_with"]
     assert len(ce) == 1 and not bool(ce.iloc[0]["directed"])
 
+def test_gnn_variant_flags_forward():
+    import torch
+    from models.model import PathGNN
+    for kwargs in [dict(use_attention=False), dict(use_edge_confidence=True)]:
+        m = PathGNN(in_dim=6, hidden_dim=16, n_features=5, relation_names=["protein_interacts_with", "coexpressed_with"], path_hidden=16, **kwargs)
+        x = torch.randn(10, 6); nt = torch.zeros(10, dtype=torch.long)
+        ei = torch.tensor([[0, 1, 2], [1, 2, 3]]); et = torch.tensor([0, 1, 0])
+        pidx = torch.tensor([[0, 1, 2, 0], [3, 2, 1, 0]]); pmask = torch.tensor([[1, 1, 1, 0], [1, 1, 1, 0]], dtype=torch.bool)
+        pet = torch.zeros(2, 3, dtype=torch.long); pf = torch.randn(2, 5)
+        ew = torch.rand(3)
+        logit, w, h = m(x, nt, ei, et, pidx, pmask, pet, pf, edge_weight=ew)
+        assert logit.shape == (2,) and torch.isfinite(logit).all()
+    # homogeneous: single relation, zeroed path edge types
+    m = PathGNN(in_dim=6, hidden_dim=16, n_features=5, relation_names=["protein_interacts_with"], path_hidden=16)
+    logit, w, h = m(torch.randn(10, 6), torch.zeros(10, dtype=torch.long), torch.tensor([[0,1],[1,2]]),
+                    torch.tensor([0,0]), torch.tensor([[0,1,2,0]]), torch.tensor([[1,1,1,0]],dtype=torch.bool),
+                    torch.zeros(2,3,dtype=torch.long), torch.randn(2,5))
+    assert logit.shape == (2,)
+
 def test_synthetic_dataset():
     p = Path(__file__).resolve().parent.parent / "data" / "synthetic" / "synthetic_expression.csv"
     assert p.exists(), "synthetic fixture missing (run scripts/make_synthetic.py)"

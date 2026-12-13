@@ -1,0 +1,12 @@
+{
+  "split": "source_gene_disjoint(seed42)",
+  "n_test": 1119,
+  "test_paths_sharing_any_node_with_train": 1119,
+  "frac": 1.0,
+  "test_paths_sharing_any_protein_node_with_train": 260,
+  "frac_protein": 0.2323503127792672,
+  "n_shared_proteins": 73,
+  "exact_duplicate_paths_in_test": 0,
+  "reverse_paths_in_test": 116,
+  "note": "Gene-disjoint removes source-gene overlap by construction, but intermediate STRING protein nodes and pathway targets remain shared - the channel quantified here."
+}
