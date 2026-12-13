@@ -1,0 +1,34 @@
+{
+  "hgt_means": {
+    "gene_disjoint": {
+      "AUROC_PU": [
+        0.9486560187081974,
+        0.019390508180201212
+      ],
+      "AUPRC_PU": [
+        0.5490233058044144,
+        0.11849168059534991
+      ]
+    },
+    "gene_disjoint+reverse_exclusion": {
+      "AUROC_PU": [
+        0.9518959155727318,
+        0.018676906904293987
+      ],
+      "AUPRC_PU": [
+        0.5634920321719679,
+        0.11127576641948285
+      ]
+    }
+  },
+  "config": {
+    "hidden": 128,
+    "heads": 4,
+    "layers": 2,
+    "epochs": 150,
+    "lr": 0.002,
+    "wd": 0.0001,
+    "seed_protocol": "model seed = split seed 42-47"
+  },
+  "note": "Per-relation softmax simplification of HGT joint softmax; edge confidence unused. Exploratory trial; report whichever way it falls."
+}
