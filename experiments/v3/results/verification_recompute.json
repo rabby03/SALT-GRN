@@ -1,0 +1,228 @@
+{
+  "nodes": 1135,
+  "edges": 1575,
+  "nodes_by_type": {
+    "protein": 830,
+    "gene": 249,
+    "pathway": 42,
+    "rice_genotype": 8,
+    "salt_stress_phenotype": 2,
+    "experimental_condition": 2,
+    "transcription_factor": 1,
+    "tissue": 1
+  },
+  "edges_by_type": {
+    "protein_interacts_with": 712,
+    "coexpressed_with": 322,
+    "gene_associated_with_salt_response": 250,
+    "encodes_protein": 213,
+    "gene_in_pathway": 76,
+    "genotype_exhibits_phenotype": 2
+  },
+  "edges_by_category": {
+    "functional_association": 499,
+    "coexpression": 322,
+    "differential_expression": 250,
+    "identifier_mapping": 213,
+    "experimental_direct": 213,
+    "pathway_annotation": 76,
+    "curated_phenotype": 2
+  },
+  "n_paths": 4000,
+  "path_categories": {
+    "coexpression_supported": 2878,
+    "computationally_supported": 866,
+    "protein_association_experimental": 256
+  },
+  "n_sources": 43,
+  "path_length_dist": {
+    "2": 1202,
+    "3": 360,
+    "4": 620,
+    "5": 1818
+  },
+  "n_directed_edge_rows": 541,
+  "directed_by_reltype": {
+    "coexpressed_with": 0,
+    "encodes_protein": 213,
+    "gene_associated_with_salt_response": 250,
+    "gene_in_pathway": 76,
+    "genotype_exhibits_phenotype": 2,
+    "protein_interacts_with": 0
+  },
+  "split42": {
+    "found_matches_saved_dataset_order": true,
+    "n_train": 2881,
+    "n_test": 1119,
+    "n_train_pos": 201,
+    "n_test_pos": 55,
+    "source_overlap": []
+  },
+  "reverse_in_test": 116,
+  "exact_dup_in_test": 0,
+  "near_duplicate_cross_split_pairs_Jaccard>=0.8": 0,
+  "same_source_target_pairs_total": 4846,
+  "de_pooled_sig": 305,
+  "de_per_genotype_sig": {
+    "BRRIdhan 29: salt_vs_control": 2,
+    "Banikat: salt_vs_control": 0,
+    "IR58: salt_vs_control": 0,
+    "Nipponbare: salt_vs_control": 5,
+    "Oryza latifolia: salt_vs_control": 1052,
+    "Oryza rufipogon: salt_vs_control": 30,
+    "PSBRc50: salt_vs_control": 0,
+    "Pokkali: salt_vs_control": 1,
+    "all_genotypes_pooled: salt_vs_control": 305
+  },
+  "cross_dataset_overlap_recomputed": {
+    "FL478": {
+      "n_sig2": 228,
+      "overlap": 69,
+      "p": 8.0783876988033e-83
+    },
+    "Hassawi": {
+      "n_sig2": 608,
+      "overlap": 108,
+      "p": 1.883225302660396e-104
+    },
+    "IR29": {
+      "n_sig2": 1693,
+      "overlap": 174,
+      "p": 2.327264420529204e-135
+    },
+    "Nonabokra": {
+      "n_sig2": 459,
+      "overlap": 117,
+      "p": 5.235702962091384e-134
+    }
+  },
+  "cross_bg": 29923,
+  "cross_sig1": 305,
+  "metrics_saved": [
+    {
+      "model": "logistic_regression",
+      "AUROC_PU": 0.9045283663704716,
+      "AUPRC_PU": 0.2100992486138535
+    },
+    {
+      "model": "random_forest",
+      "AUROC_PU": 0.965029049897471,
+      "AUPRC_PU": 0.5376110580137831
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "AUROC_PU": 0.9582023239917976,
+      "AUPRC_PU": 0.5035495274955024
+    },
+    {
+      "model": "mlp",
+      "AUROC_PU": 0.946701982228298,
+      "AUPRC_PU": 0.3583537702804397
+    },
+    {
+      "model": "xgboost",
+      "AUROC_PU": 0.959765892002734,
+      "AUPRC_PU": 0.5214413289914794
+    },
+    {
+      "model": "hetero_rgcn_path_gnn_PU_mean_seeds",
+      "AUROC_PU": 0.955462519936204,
+      "AUPRC_PU": 0.5784651868211
+    },
+    {
+      "model": "gnn_ablation_no_string_edges",
+      "AUROC_PU": 0.9558441558441558,
+      "AUPRC_PU": 0.5774718075759641
+    },
+    {
+      "model": "rf_ablation_without_transcriptomics",
+      "AUROC_PU": 0.9177118933697882,
+      "AUPRC_PU": 0.424165046441141
+    },
+    {
+      "model": "rf_ablation_without_string",
+      "AUROC_PU": 0.9262645249487356,
+      "AUPRC_PU": 0.254630870544402
+    },
+    {
+      "model": "rf_ablation_without_topology",
+      "AUROC_PU": 0.9679254955570744,
+      "AUPRC_PU": 0.5815891928697868
+    },
+    {
+      "model": "rf_ablation_without_annotation",
+      "AUROC_PU": 0.9634654818865344,
+      "AUPRC_PU": 0.5514045235731347
+    },
+    {
+      "model": "rf_ablation_without_evidence",
+      "AUROC_PU": 0.9280502392344498,
+      "AUPRC_PU": 0.2759363177047743
+    },
+    {
+      "model": "rf_ablation_without_context",
+      "AUROC_PU": 0.965029049897471,
+      "AUPRC_PU": 0.5376110580137831
+    }
+  ],
+  "multiseed_means": [
+    {
+      "model": "hist_gradient_boosting",
+      "AUROC_mean": 0.9607,
+      "AUROC_std": 0.0038,
+      "AUPRC_mean": 0.5573,
+      "AUPRC_std": 0.0576
+    },
+    {
+      "model": "logistic_regression",
+      "AUROC_mean": 0.9172,
+      "AUROC_std": 0.0131,
+      "AUPRC_mean": 0.2611,
+      "AUPRC_std": 0.0719
+    },
+    {
+      "model": "mlp",
+      "AUROC_mean": 0.9373,
+      "AUROC_std": 0.0108,
+      "AUPRC_mean": 0.3271,
+      "AUPRC_std": 0.0444
+    },
+    {
+      "model": "random_forest",
+      "AUROC_mean": 0.9594,
+      "AUROC_std": 0.0165,
+      "AUPRC_mean": 0.5596,
+      "AUPRC_std": 0.1345
+    },
+    {
+      "model": "xgboost",
+      "AUROC_mean": 0.9649,
+      "AUROC_std": 0.0082,
+      "AUPRC_mean": 0.6005,
+      "AUPRC_std": 0.0878
+    }
+  ],
+  "checksum_status": {
+    "data/processed/dataset_manifest.json": "match",
+    "data/processed/differential_expression.csv": "match",
+    "data/processed/gene_expression_matrix.csv": "match",
+    "data/processed/sample_metadata.csv": "match",
+    "data/processed/genotype_metadata.csv": "match",
+    "data/processed/identifier_mapping.csv": "match",
+    "data/processed/string_interactions.csv": "match",
+    "data/processed/pathway_annotations.csv": "match",
+    "data/processed/candidate_paths.json": "match",
+    "data/processed/candidate_path_features.csv": "match",
+    "data/networks/heterogeneous_graph.pt": "match",
+    "data/networks/graph_statistics.json": "match",
+    "reports/candidate_regulators/candidate_master_regulators.csv": "match",
+    "reports/candidate_regulators/candidate_path_ranking.csv": "match",
+    "reports/candidate_regulators/priority_followup_dossier.md": "match",
+    "reports/tables/evaluation_metrics.csv": "match",
+    "reports/tables/gnn_tuning_sweep.csv": "match",
+    "reports/tables/cross_dataset_overlap_gse331250.csv": "match",
+    "reports/final_report/final_research_report.md": "match"
+  },
+  "n_checksum_match": 19,
+  "n_checksum_total": 19
+}
