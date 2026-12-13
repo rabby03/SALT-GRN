@@ -1,0 +1,33 @@
+{
+  "n_sig_all8_genotypes": 305,
+  "n_sig_excl_latofolia_only": 121,
+  "n_sig_cultivated_only_excl_both_wild": 0,
+  "overlap_cultivated_with_all": 0,
+  "jaccard_cultivated_vs_all": 0.0,
+  "candidate_genes_cultivated_only": {
+    "Os01g0642200": {
+      "all8_log2FC": -1.1402053419783935,
+      "all8_FDR": 0.0042000964025448,
+      "cultivated_log2FC": -0.6427879069891689,
+      "cultivated_FDR": 0.39202448284290997
+    },
+    "Os02g0612900": {
+      "all8_log2FC": 1.1734969314285473,
+      "all8_FDR": 0.0111798032612,
+      "cultivated_log2FC": 0.8077690710274648,
+      "cultivated_FDR": 0.4649681323043467
+    },
+    "Os08g0133100": {
+      "all8_log2FC": 1.3482899037970664,
+      "all8_FDR": 0.0027713542122955,
+      "cultivated_log2FC": 1.046426111617551,
+      "cultivated_FDR": 0.1037864403367252
+    },
+    "Os01g0759200": {
+      "all8_log2FC": -0.4135944902085749,
+      "all8_FDR": 0.3282760965673464,
+      "cultivated_log2FC": -0.16117190663463116,
+      "cultivated_FDR": 0.8686184040927353
+    }
+  }
+}

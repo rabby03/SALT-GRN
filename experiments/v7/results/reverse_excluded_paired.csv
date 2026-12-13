@@ -1,0 +1,13 @@
+split_seed,model,protocol,n_test,n_test_positive,AUROC_PU,AUPRC_PU,P@20,n_train
+42,random_forest,gene_disjoint+reverse_exclusion,1003,45,0.9624333101368592,0.4745797315846073,0.55,
+42,xgboost,gene_disjoint+reverse_exclusion,1003,45,0.9580723729993041,0.467670015058192,0.5,
+42,hist_gradient_boosting,gene_disjoint+reverse_exclusion,1003,45,0.955741127348643,0.39822797008174327,0.4,
+42,hetero_rgcn,gene_disjoint+reverse_exclusion,1003,45,0.9524704244954767,0.5469250630998317,0.6,2881.0
+43,random_forest,gene_disjoint+reverse_exclusion,884,76,0.9416769801980198,0.4363684557584452,0.35,
+43,xgboost,gene_disjoint+reverse_exclusion,884,76,0.9617313705054715,0.6073708439834521,0.6,
+43,hist_gradient_boosting,gene_disjoint+reverse_exclusion,884,76,0.9596550937988535,0.5683016659691165,0.55,
+43,hetero_rgcn,gene_disjoint+reverse_exclusion,884,76,0.9286412193850964,0.36617835208352933,0.2,3005.0
+44,random_forest,gene_disjoint+reverse_exclusion,911,25,0.965372460496614,0.6173200291083509,0.65,
+44,xgboost,gene_disjoint+reverse_exclusion,911,25,0.9672234762979683,0.5990617054551999,0.65,
+44,hist_gradient_boosting,gene_disjoint+reverse_exclusion,911,25,0.9541309255079007,0.5022980606965399,0.4,
+44,hetero_rgcn,gene_disjoint+reverse_exclusion,911,25,0.9807223476297969,0.5812808029152567,0.65,2974.0
