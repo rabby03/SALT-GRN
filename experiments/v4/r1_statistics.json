@@ -1,0 +1,29 @@
+{
+  "wilcoxon_auroc_gnn_vs_baselines_across_3_splits": {
+    "random_forest": {
+      "W": 1.0,
+      "p_two_sided": 0.5,
+      "note": "n=3 splits; minimum achievable p=0.25 - underpowered by construction"
+    },
+    "xgboost": {
+      "W": 1.0,
+      "p_two_sided": 0.5,
+      "note": "n=3 splits; minimum achievable p=0.25 - underpowered by construction"
+    },
+    "hist_gradient_boosting": {
+      "W": 2.0,
+      "p_two_sided": 0.75,
+      "note": "n=3 splits; minimum achievable p=0.25 - underpowered by construction"
+    }
+  },
+  "gnn_seed_stability_split42": {
+    "seed43_vs_seed42": {
+      "spearman_scores": 0.7076812713444752,
+      "top100_overlap": 85
+    },
+    "seed44_vs_seed42": {
+      "spearman_scores": 0.8409665452711885,
+      "top100_overlap": 85
+    }
+  }
+}

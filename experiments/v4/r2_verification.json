@@ -1,0 +1,8 @@
+{
+  "n_removed_reverse_paths": 116,
+  "source_gene_overlap_train_test": [],
+  "exact_duplicate_test_paths": 0,
+  "remaining_reverse_paths": 0,
+  "pu_label_definition": "unchanged (protein_association_experimental = positive; all else unlabeled)",
+  "note": "RF comparator recomputed under identical protocol for pairing; matches v2 audit RF reverse-excluded seed42 (0.962/0.475 expected)."
+}

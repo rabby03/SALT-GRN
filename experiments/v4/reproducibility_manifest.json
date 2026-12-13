@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-13T09:05:45.906538+00:00",
+  "python": "3.13.12",
+  "platform": "Linux-7.3.0-15-generic-x86_64-with-glibc2.44",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.4.5",
+  "pandas": "3.0.5",
+  "splits_seeds": [
+    42,
+    43,
+    44
+  ],
+  "gnn_model_seeds": "split-seed matched (R1); 42/43/44 stability on split42",
+  "pu_labels": "unchanged from v1/v2 (candidate_path_dataset.pt y)",
+  "bootstrap": "source-gene cluster bootstrap, 500 reps (CIs) / 1000-rep diffs where stated in code",
+  "models": [
+    "hetero_rgcn (tuned config from config/thresholds.yaml)",
+    "random_forest",
+    "xgboost",
+    "hist_gradient_boosting"
+  ],
+  "originals_preserved": true,
+  "manuscript_modified": false,
+  "r3_executed": false
+}
