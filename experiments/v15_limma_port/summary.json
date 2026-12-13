@@ -1,0 +1,53 @@
+{
+  "method": "inmoose 0.9.1 (Python port of Bioconductor limma), eBayes defaults",
+  "n_genes_common": 29923,
+  "n_pooled_FDR05_manuscript_custom_d0eq6": 305,
+  "n_pooled_FDR05_inmoose_limma": 56,
+  "n_overlap": 55,
+  "pearson_t_manuscript_vs_limma": 0.993067382074986,
+  "candidates": [
+    {
+      "gene_id": "Os01g0642200",
+      "manuscript_pooled_FDR": 0.0042000964025448,
+      "inmoose_limma_pooled_FDR": 0.056972248858862914,
+      "manuscript_log2FC": -1.1402053419783935,
+      "inmoose_logFC": -1.1402053419784017
+    },
+    {
+      "gene_id": "Os02g0612900",
+      "manuscript_pooled_FDR": 0.0111798032612,
+      "inmoose_limma_pooled_FDR": 0.056972248858862914,
+      "manuscript_log2FC": 1.1734969314285473,
+      "inmoose_logFC": 1.1734969314285373
+    },
+    {
+      "gene_id": "Os08g0133100",
+      "manuscript_pooled_FDR": 0.0027713542122955,
+      "inmoose_limma_pooled_FDR": 0.036258431522706205,
+      "manuscript_log2FC": 1.3482899037970664,
+      "inmoose_logFC": 1.3482899037970624
+    },
+    {
+      "gene_id": "Os01g0759200",
+      "manuscript_pooled_FDR": 0.3282760965673464,
+      "inmoose_limma_pooled_FDR": 0.41077865980690526,
+      "manuscript_log2FC": -0.4135944902085749,
+      "inmoose_logFC": -0.41359449020857664
+    }
+  ],
+  "note": "Same expression matrix. Pooled design: intercept+salt+genotype dummies. Per-genotype: cell-means contrasts. inmoose is a validated Python port, not R limma itself.",
+  "cellmeans_avg_contrast": {
+    "df_prior": 2.8437091772897225,
+    "s2_prior": 0.4215104254552247,
+    "n_FDR05_inmoose_limma_cellmeans_avg": 568,
+    "n_manuscript_305_subset_of_limma": 305,
+    "pearson_t_manuscript_vs_limma_cellmeans": 0.994988593373564,
+    "candidates_FDR": {
+      "Os01g0642200": 0.0009899990738221531,
+      "Os02g0612900": 0.009565053189088788,
+      "Os08g0133100": 0.0009899990738221531,
+      "Os01g0759200": 0.2903322757341019
+    },
+    "note": "Equal-weight average of per-genotype salt-control cell-mean contrasts; variance from cell-means fit (matches manuscript moderation model). Additive genotype-blocked limma (interaction in residual) gives 56 FDR genes - pooled significance depends on variance model; see report in manuscript \u00a73/\u00a74.1."
+  }
+}

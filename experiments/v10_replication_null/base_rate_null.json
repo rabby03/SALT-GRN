@@ -1,0 +1,78 @@
+{
+  "sets": [
+    {
+      "set": "all_universe",
+      "n": 29923,
+      "n_ge1": 1930,
+      "n_ge2": 497,
+      "n_ge3": 266,
+      "frac_ge1": 0.06449888045984695,
+      "frac_ge2": 0.01660929719613675
+    },
+    {
+      "set": "discovery_pooled_DE_305",
+      "n": 305,
+      "n_ge1": 197,
+      "n_ge2": 123,
+      "n_ge3": 91,
+      "frac_ge1": 0.6459016393442623,
+      "frac_ge2": 0.40327868852459015
+    },
+    {
+      "set": "candidate_matrix_20",
+      "n": 20,
+      "n_ge1": 5,
+      "n_ge2": 3,
+      "n_ge3": 2,
+      "frac_ge1": 0.25,
+      "frac_ge2": 0.15
+    },
+    {
+      "set": "model_top20_regulators",
+      "n": 20,
+      "n_ge1": 5,
+      "n_ge2": 3,
+      "n_ge3": 2,
+      "frac_ge1": 0.25,
+      "frac_ge2": 0.15
+    },
+    {
+      "set": "tier1_focus_3",
+      "n": 3,
+      "n_ge1": 3,
+      "n_ge2": 3,
+      "n_ge3": 2,
+      "frac_ge1": 1.0,
+      "frac_ge2": 1.0
+    }
+  ],
+  "per_genotype_frac_of_pooled305_replicated": {
+    "FL478": 0.2262295081967213,
+    "Hassawi": 0.3540983606557377,
+    "IR29": 0.5704918032786885,
+    "Nonabokra": 0.3836065573770492
+  },
+  "per_genotype_frac_of_universe_replicated": {
+    "FL478": 0.007419042208334726,
+    "Hassawi": 0.01764528957657989,
+    "IR29": 0.05407211843732246,
+    "Nonabokra": 0.015105437289041875
+  },
+  "null_random20_from_universe": {
+    "n_ge1_mean": 1.28335,
+    "n_ge1_p95": 3.0,
+    "n_ge2_mean": 0.32845,
+    "frac_ge1_mean": 0.0641675
+  },
+  "null_random20_from_pooled305": {
+    "n_ge1_mean": 12.93555,
+    "n_ge1_p95": 16.0,
+    "n_ge2_mean": 8.0581,
+    "frac_ge1_mean": 0.6467775
+  },
+  "empirical_p_vs_pooled305_null_random20": {
+    "P(n_ge1>=observed)": 1.0,
+    "P(n_ge2>=observed)": 0.997
+  },
+  "note": "Replication = validation FDR<0.05 concordant with discovery pooled sign, per genotype. Candidate set was selected by composite regulator score (not random sampling); nulls quantify base rates incl. 20x4 multiplicity, they do not validate selection."
+}
