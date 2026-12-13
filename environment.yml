@@ -1,0 +1,15 @@
+name: salt-grn
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - requests
+  - pyyaml
+  - pytorch
+  - pytest

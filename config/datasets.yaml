@@ -1,0 +1,26 @@
+# Candidate datasets investigated. Inclusion decided after metadata verification (see reports/dataset_discovery_report.json)
+datasets:
+  - accession: GSE79043
+    source: GEO
+    platform: GPL8852
+    type: microarray
+    status: primary_verified
+    notes: "8 rice genotypes x 0/120 mM NaCl x 3 reps, whole seedling, 48 samples. Includes BRRI dhan29 (Bangladesh). PMID 27200040, DOI 10.3389/fpls.2016.00567"
+  - accession: GSE33015
+    source: GEO
+    status: candidate_to_verify
+    notes: "Rice salt stress (IR29/FL478 roots/shoots) - investigated as possible independent validation; integrated only if metadata verify."
+queries:
+  geo_search_terms:
+    - "Oryza sativa salt salinity"
+    - "rice BRRI dhan salt"
+    - "Kutepatnai salt rice"
+    - "Charobalam salt rice"
+bangladeshi_varieties_to_verify:
+  - BRRI dhan29
+  - BRRI dhan47
+  - BRRI dhan67
+  - BRRI dhan97
+  - BRRI dhan99
+  - Kutepatnai
+  - Charobalam

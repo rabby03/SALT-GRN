@@ -1,0 +1,77 @@
+ncbi_gene_id,pathway_id,pathway_name,database,evidence_code,retrieval_timestamp,gene_id
+4327213,osa00020,Citrate cycle (TCA cycle) - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.289303+00:00,Os01g0248400
+4327020,osa00061,Fatty acid biosynthesis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.290434+00:00,Os01g0761300
+4351483,osa00061,Fatty acid biosynthesis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.290540+00:00,Os12g0143900
+4326503,osa00071,Fatty acid degradation - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.290701+00:00,Os01g0348600
+4332628,osa00071,Fatty acid degradation - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.290735+00:00,Os03g0310400
+4351483,osa00071,Fatty acid degradation - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.290822+00:00,Os12g0143900
+4348705,osa00130,Ubiquinone and other terpenoid-quinone biosynthesis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.291187+00:00,Os10g0436800
+4339122,osa00190,Oxidative phosphorylation - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.291492+00:00,Os05g0480700
+4327020,osa00280,"Valine, leucine and isoleucine degradation - Oryza sativa japonica (Japanese rice)",KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.293726+00:00,Os01g0761300
+4332628,osa00280,"Valine, leucine and isoleucine degradation - Oryza sativa japonica (Japanese rice)",KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.293759+00:00,Os03g0310400
+4332628,osa00310,Lysine degradation - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.293988+00:00,Os03g0310400
+4324282,osa00340,Histidine metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.294241+00:00,Os01g0232700
+4332628,osa00360,Phenylalanine metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.294464+00:00,Os03g0310400
+4325177,osa00380,Tryptophan metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.294561+00:00,Os01g0273800
+4332628,osa00380,Tryptophan metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.294598+00:00,Os03g0310400
+4332628,osa00410,beta-Alanine metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.294928+00:00,Os03g0310400
+4327213,osa00480,Glutathione metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.295382+00:00,Os01g0248400
+4343804,osa00531,Glycosaminoglycan degradation - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.296904+00:00,Os07g0598400
+4338126,osa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.297495+00:00,Os05g0220100
+4326503,osa00592,alpha-Linolenic acid metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.298258+00:00,Os01g0348600
+4332628,osa00640,Propanoate metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.299687+00:00,Os03g0310400
+4332628,osa00650,Butanoate metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.299876+00:00,Os03g0310400
+4326818,osa00730,Thiamine metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.300307+00:00,Os01g0931400
+4326319,osa00920,Sulfur metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.301755+00:00,Os01g0667200
+4324282,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.304008+00:00,Os01g0232700
+4325177,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.304216+00:00,Os01g0273800
+4326319,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.304425+00:00,Os01g0667200
+4326503,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.304445+00:00,Os01g0348600
+4326818,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.304534+00:00,Os01g0931400
+4327020,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.304615+00:00,Os01g0761300
+4327213,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.304661+00:00,Os01g0248400
+4332628,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.305864+00:00,Os03g0310400
+4338126,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.307073+00:00,Os05g0220100
+4339122,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.307251+00:00,Os05g0480700
+4343804,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.308245+00:00,Os07g0598400
+4348705,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.309269+00:00,Os10g0436800
+4351483,osa01100,Metabolic pathways - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.309914+00:00,Os12g0143900
+4324282,osa01110,Biosynthesis of secondary metabolites - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.311014+00:00,Os01g0232700
+4326503,osa01110,Biosynthesis of secondary metabolites - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.311255+00:00,Os01g0348600
+4327213,osa01110,Biosynthesis of secondary metabolites - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.311399+00:00,Os01g0248400
+4332628,osa01110,Biosynthesis of secondary metabolites - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.312151+00:00,Os03g0310400
+4348705,osa01110,Biosynthesis of secondary metabolites - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.314301+00:00,Os10g0436800
+4327213,osa01200,Carbon metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.315132+00:00,Os01g0248400
+4327213,osa01210,2-Oxocarboxylic acid metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.315812+00:00,Os01g0248400
+4326503,osa01212,Fatty acid metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.316053+00:00,Os01g0348600
+4327020,osa01212,Fatty acid metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.316056+00:00,Os01g0761300
+4332628,osa01212,Fatty acid metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.316086+00:00,Os03g0310400
+4351483,osa01212,Fatty acid metabolism - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.316224+00:00,Os12g0143900
+4324282,osa01230,Biosynthesis of amino acids - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.316277+00:00,Os01g0232700
+4327213,osa01230,Biosynthesis of amino acids - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.316339+00:00,Os01g0248400
+4326818,osa01240,Biosynthesis of cofactors - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.317208+00:00,Os01g0931400
+4348705,osa01240,Biosynthesis of cofactors - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.317690+00:00,Os10g0436800
+4343679,osa03010,Ribosome - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.319351+00:00,Os07g0572900
+4324102,osa03013,Nucleocytoplasmic transport - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.319668+00:00,Os01g0604700
+4330120,osa03018,RNA degradation - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.320381+00:00,Os02g0641800
+4336254,osa03020,RNA polymerase - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.320685+00:00,Os04g0492300
+4328823,osa03040,Spliceosome - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.321130+00:00,Os02g0234800
+4339468,osa03082,ATP-dependent chromatin remodeling - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.322064+00:00,Os05g0540800
+4341494,osa03250,Viral life cycle - HIV-1 - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.322417+00:00,Os06g0608500
+4341494,osa03272,Virion - Hepatitis viruses - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.322484+00:00,Os06g0608500
+4328616,osa04016,MAPK signaling pathway - plant - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.323673+00:00,Os02g0196600
+107275887,osa04075,Plant hormone signal transduction - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.324222+00:00,Os05g0395600
+4325177,osa04075,Plant hormone signal transduction - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.324370+00:00,Os01g0273800
+4351500,osa04075,Plant hormone signal transduction - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.325159+00:00,Os12g0147800
+4338511,osa04120,Ubiquitin mediated proteolysis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.325609+00:00,Os05g0354300
+4339122,osa04142,Lysosome biogenesis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.326966+00:00,Os05g0480700
+4344687,osa04142,Lysosome biogenesis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.327050+00:00,Os08g0154900
+4348463,osa04142,Lysosome biogenesis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.327106+00:00,Os10g0368400
+4341494,osa04144,Endocytosis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.327495+00:00,Os06g0608500
+4339122,osa04145,Phagocytosis - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.327883+00:00,Os05g0480700
+4327213,osa04146,Peroxisome - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.328084+00:00,Os01g0248400
+4343871,osa04146,Peroxisome - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.328229+00:00,Os07g0608800
+4351483,osa04146,Peroxisome - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.328297+00:00,Os12g0143900
+9268894,osa04146,Peroxisome - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.328311+00:00,Os01g0107000
+4325693,osa04626,Plant-pathogen interaction - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.329171+00:00,Os01g0135700
+4351886,osa04626,Plant-pathogen interaction - Oryza sativa japonica (Japanese rice),KEGG,KEGG_orthology_annotation,2026-12-13T07:52:01.329662+00:00,Os12g0246700

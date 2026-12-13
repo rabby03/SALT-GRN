@@ -1,0 +1,11 @@
+# Raw downloads + API cache (regenerable; URLs in REPRODUCIBILITY_MANIFEST.json)
+data/raw/
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+# Release zip is published as a GitHub Release asset, not tracked in git
+SALT-GRN_release.zip
+# Large regenerable outputs (rebuild with: python3 -u main.py)
+data/processed/differential_expression.csv
+data/processed/gene_expression_matrix.csv

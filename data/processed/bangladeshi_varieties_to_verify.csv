@@ -1,0 +1,8 @@
+variety,country_origin,salt_tolerance_classification,phenotype_provenance,in_GSE79043
+BRRI dhan29,Bangladesh (per brief; verify),unknown,NOT asserted in this pipeline run; literature search results recorded separately in novelty/validation outputs.,True
+BRRI dhan47,Bangladesh (per brief; verify),unknown,NOT asserted in this pipeline run; literature search results recorded separately in novelty/validation outputs.,False
+BRRI dhan67,Bangladesh (per brief; verify),unknown,NOT asserted in this pipeline run; literature search results recorded separately in novelty/validation outputs.,False
+BRRI dhan97,Bangladesh (per brief; verify),unknown,NOT asserted in this pipeline run; literature search results recorded separately in novelty/validation outputs.,False
+BRRI dhan99,Bangladesh (per brief; verify),unknown,NOT asserted in this pipeline run; literature search results recorded separately in novelty/validation outputs.,False
+Kutepatnai,Bangladesh (per brief; verify),unknown,NOT asserted in this pipeline run; literature search results recorded separately in novelty/validation outputs.,False
+Charobalam,Bangladesh (per brief; verify),unknown,NOT asserted in this pipeline run; literature search results recorded separately in novelty/validation outputs.,False

@@ -1,0 +1,37 @@
+{
+  "BRRI dhan29": {
+    "hit_count": 57,
+    "phenotype_asserted": "unknown",
+    "note": "hits recorded; phenotype not inferred automatically"
+  },
+  "BRRI dhan47": {
+    "hit_count": 27,
+    "phenotype_asserted": "unknown",
+    "note": "hits recorded; phenotype not inferred automatically"
+  },
+  "BRRI dhan67": {
+    "hit_count": 17,
+    "phenotype_asserted": "unknown",
+    "note": "hits recorded; phenotype not inferred automatically"
+  },
+  "BRRI dhan97": {
+    "hit_count": 6,
+    "phenotype_asserted": "unknown",
+    "note": "hits recorded; phenotype not inferred automatically"
+  },
+  "BRRI dhan99": {
+    "hit_count": 6,
+    "phenotype_asserted": "unknown",
+    "note": "hits recorded; phenotype not inferred automatically"
+  },
+  "Kutepatnai": {
+    "hit_count": 2,
+    "phenotype_asserted": "unknown",
+    "note": "hits recorded; phenotype not inferred automatically"
+  },
+  "Charobalam": {
+    "hit_count": 2,
+    "phenotype_asserted": "unknown",
+    "note": "hits recorded; phenotype not inferred automatically"
+  }
+}

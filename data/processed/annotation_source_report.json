@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "source": "STRING",
+      "status": "ok",
+      "n_interactions": 712,
+      "n_resolved": 213
+    },
+    {
+      "source": "PlantTFDB Osj TF list",
+      "status": "ok",
+      "n_tf": 2408
+    },
+    {
+      "source": "PlantRegMap TF-target",
+      "status": "failed",
+      "n": 0
+    },
+    {
+      "source": "PlantRegMap",
+      "url": "https://plantregmap.cbi.pku.edu.cn/download/RegulatoryNetwork/Osa.regulatory_network.txt.gz",
+      "error": "fetch failed after 1 retries: https://plantregmap.cbi.pku.edu.cn/download/RegulatoryNetwork/Osa.regulatory_network.txt.gz :: HTTPSConnectionPool(host='plantregmap.cbi.pku.edu.cn', port=443): Max retries exceeded with url: /download/RegulatoryNetwork/Osa.regulatory_network.txt.gz (Caused by ConnectTi"
+    },
+    {
+      "source": "PlantRegMap",
+      "url": "https://plantregmap.cbi.pku.edu.cn/download.php?species=Osa",
+      "error": "fetch failed after 1 retries: https://plantregmap.cbi.pku.edu.cn/download.php?species=Osa :: HTTPSConnectionPool(host='plantregmap.cbi.pku.edu.cn', port=443): Max retries exceeded with url: /download.php?species=Osa (Caused by ConnectTimeoutError(<HTTPSConnection(host='plantregmap.cbi.pku.edu.cn', p"
+    },
+    {
+      "source": "KEGG osa",
+      "status": "ok",
+      "n_gene_pathway_links": 14277
+    },
+    {
+      "source": "NCBI OSNPB-alias GeneID bridge (for KEGG)",
+      "status": "ok",
+      "n_mapped_seed_genes": 170,
+      "n_seed_kegg_links": 76
+    },
+    {
+      "source": "PlantTFDB UniProt bridge",
+      "status": "ok",
+      "n_seed_tf_via_bridge": 1,
+      "n_tf_uniprot_accessions": 665
+    }
+  ],
+  "retrieved_at": "2026-12-13T07:50:26.629047+00:00"
+}

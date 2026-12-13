@@ -1,0 +1,239 @@
+[
+  {
+    "gene_id": "Os01g0348600",
+    "preferred_name": "Q94CN1_ORYSJ",
+    "literature_query": "\"Os01g0348600\" OR \"Q94CN1_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os02g0580500",
+    "preferred_name": "Q6EP40_ORYSJ",
+    "literature_query": "\"Os02g0580500\" OR \"Q6EP40_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os03g0663400",
+    "preferred_name": "Q75GX3_ORYSJ",
+    "literature_query": "\"Os03g0663400\" OR \"Q75GX3_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os01g0759200",
+    "preferred_name": "CIPK30",
+    "literature_query": "\"Os01g0759200\" OR \"CIPK30\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 2,
+    "top_references": [
+      {
+        "pmid": "36293306",
+        "doi": "10.3390/ijms232012451",
+        "title": "The OsCBL8-OsCIPK17 Module Regulates Seedling Growth and Confers Resistance to Heat and Drought in Rice."
+      },
+      {
+        "pmid": "28507554",
+        "doi": "10.3389/fpls.2017.00647",
+        "title": "Large Differences in Gene Expression Responses to Drought and Heat Stress between Elite Barley Cultivar Scarlett and a Spanish Landrace."
+      }
+    ],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "A_known_relationship_recovered"
+  },
+  {
+    "gene_id": "Os01g0248400",
+    "preferred_name": "Q9XHX4_ORYSJ",
+    "literature_query": "\"Os01g0248400\" OR \"Q9XHX4_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os02g0208700",
+    "preferred_name": "A0A0P0VGE5",
+    "literature_query": "\"Os02g0208700\" OR \"A0A0P0VGE5\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os03g0168200",
+    "preferred_name": "Q8S7U4_ORYSJ",
+    "literature_query": "\"Os03g0168200\" OR \"Q8S7U4_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os01g0273900",
+    "preferred_name": "A0A0P0V1P2",
+    "literature_query": "\"Os01g0273900\" OR \"A0A0P0V1P2\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os01g0251000",
+    "preferred_name": "Q0JP16_ORYSJ",
+    "literature_query": "\"Os01g0251000\" OR \"Q0JP16_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os01g0107000",
+    "preferred_name": "Q657X8_ORYSJ",
+    "literature_query": "\"Os01g0107000\" OR \"Q657X8_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os01g0187400",
+    "preferred_name": "Q5SNE1_ORYSJ",
+    "literature_query": "\"Os01g0187400\" OR \"Q5SNE1_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os07g0605400",
+    "preferred_name": "Q6Z4F5_ORYSJ",
+    "literature_query": "\"Os07g0605400\" OR \"Q6Z4F5_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os01g0135700",
+    "preferred_name": "CML16",
+    "literature_query": "\"Os01g0135700\" OR \"CML16\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 30,
+    "top_references": [
+      {
+        "pmid": "41157722",
+        "doi": "10.3390/plants14203163",
+        "title": "TaCML49-B, a Calmodulin-like Protein, Interacts with TaIQD23 to Positively Regulate Salt Tolerance in Wheat."
+      },
+      {
+        "pmid": "42458237",
+        "doi": "10.1186/s12870-026-09523-5",
+        "title": "Integrated physiological, transcriptomic, and metabolomic analysis of exogenous trehalose regulating cold tolerance in grape callus."
+      },
+      {
+        "pmid": "43028945",
+        "doi": "10.3390/plants15213334",
+        "title": "Integrative GWAS and RNA-Seq Analysis Prioritizes a Major Chromosome 4H Locus and Candidate Genes for Barley Leaf Length."
+      },
+      {
+        "pmid": "31160625",
+        "doi": "10.1038/s41598-019-44681-7",
+        "title": "Isolation and expression analysis of CsCML genes in response to abiotic stresses in the tea plant (Camellia sinensis)."
+      },
+      {
+        "pmid": "41968463",
+        "doi": "10.1111/jipb.70252",
+        "title": "Pangenome analysis reveals the genetic mechanism underlying high-altitude adaptation in Qinghai-Xizang (Tibet) Plateau Rhododendron."
+      }
+    ],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "A_known_relationship_recovered"
+  },
+  {
+    "gene_id": "Os01g0642200",
+    "preferred_name": "Q5VNW4_ORYSJ",
+    "literature_query": "\"Os01g0642200\" OR \"Q5VNW4_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os02g0435200",
+    "preferred_name": "A0A0N7KF78",
+    "literature_query": "\"Os02g0435200\" OR \"A0A0N7KF78\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": true,
+    "is_de": true,
+    "novelty_class": "C_previously_overlooked_independent_computational_support"
+  },
+  {
+    "gene_id": "Os09g0499400",
+    "preferred_name": "Q0J0T4_ORYSJ",
+    "literature_query": "\"Os09g0499400\" OR \"Q0J0T4_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os03g0439000",
+    "preferred_name": "Q0DQX3_ORYSJ",
+    "literature_query": "\"Os03g0439000\" OR \"Q0DQX3_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os02g0612900",
+    "preferred_name": "Q6K623_ORYSJ",
+    "literature_query": "\"Os02g0612900\" OR \"Q6K623_ORYSJ\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os08g0133100",
+    "preferred_name": "",
+    "literature_query": "\"Os08g0133100\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  },
+  {
+    "gene_id": "Os06g0477900",
+    "preferred_name": "A0A0P0WX37",
+    "literature_query": "\"Os06g0477900\" OR \"A0A0P0WX37\" AND (rice OR Oryza) AND (salt OR salinity OR NaCl)",
+    "literature_salt_hit_count": 0,
+    "top_references": [],
+    "has_experimental_string": false,
+    "is_de": true,
+    "novelty_class": "D_novel_hypothesis_no_independent_validation"
+  }
+]

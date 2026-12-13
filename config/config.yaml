@@ -1,0 +1,19 @@
+project:
+  name: "Causal Multi-Omics Graph Learning for Discovering Salt-Tolerance Gene Regulatory Networks in Bangladeshi Rice Varieties"
+  organism: "Oryza sativa"
+  taxon_id: 4530
+  string_taxon_id: 39947
+  seed: 42
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  metadata_dir: data/metadata
+  expression_dir: data/expression
+  annotation_dir: data/annotations
+  network_dir: data/networks
+  reports_dir: reports
+network:
+  cache_dir: data/raw/cache
+  timeout_s: 60
+  max_retries: 3
+  user_agent: "SALT-GRN/1.0 (research pipeline; contact: local)"

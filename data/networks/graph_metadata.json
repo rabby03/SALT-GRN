@@ -1,0 +1,46 @@
+{
+  "organism_taxon": 4530,
+  "dataset": "GSE79043",
+  "generated_at": "2026-12-13T07:52:03.243104+00:00",
+  "transform_note": "log2(x+1)_applied",
+  "stats": {
+    "n_nodes": 1135,
+    "n_edges": 1575,
+    "nodes_by_type": {
+      "protein": 830,
+      "gene": 249,
+      "pathway": 42,
+      "rice_genotype": 8,
+      "salt_stress_phenotype": 2,
+      "experimental_condition": 2,
+      "transcription_factor": 1,
+      "tissue": 1
+    },
+    "edges_by_type": {
+      "protein_interacts_with": 712,
+      "coexpressed_with": 322,
+      "gene_associated_with_salt_response": 250,
+      "encodes_protein": 213,
+      "gene_in_pathway": 76,
+      "genotype_exhibits_phenotype": 2
+    },
+    "edges_by_category": {
+      "functional_association": 499,
+      "coexpression": 322,
+      "differential_expression": 250,
+      "identifier_mapping": 213,
+      "experimental_direct": 213,
+      "pathway_annotation": 76,
+      "curated_phenotype": 2
+    },
+    "n_directed_edges": 541,
+    "weakly_connected_components": 11
+  },
+  "validation": {
+    "issues": [],
+    "valid": true,
+    "n_nodes": 1135,
+    "n_edges": 1575
+  },
+  "pyg_note": "plain-dict heterogeneous graph (PyG-compatible fields, no PyG dependency)"
+}

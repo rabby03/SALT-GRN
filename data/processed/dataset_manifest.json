@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-13T07:54:16.759525+00:00",
+  "dataset": {
+    "accession": "GSE79043",
+    "platform": "GPL8852",
+    "type": "microarray (Agilent 4x44K)",
+    "n_samples": 46,
+    "n_genes_after_aggregation": 29923,
+    "value_transform": "log2(x+1)_applied",
+    "quantile_normalized": true,
+    "reference": "Hossain et al. 2016 Front Plant Sci, PMID 27200040, DOI 10.3389/fpls.2016.00567",
+    " inclusion": "verified: genotypes/treatment/tissue/replicates parsed from GEO sample records"
+  },
+  "annotation_sources": {
+    "sources": [
+      {
+        "source": "STRING",
+        "status": "ok",
+        "n_interactions": 712,
+        "n_resolved": 213
+      },
+      {
+        "source": "PlantTFDB Osj TF list",
+        "status": "ok",
+        "n_tf": 2408
+      },
+      {
+        "source": "PlantRegMap TF-target",
+        "status": "failed",
+        "n": 0
+      },
+      {
+        "source": "PlantRegMap",
+        "url": "https://plantregmap.cbi.pku.edu.cn/download/RegulatoryNetwork/Osa.regulatory_network.txt.gz",
+        "error": "fetch failed after 1 retries: https://plantregmap.cbi.pku.edu.cn/download/RegulatoryNetwork/Osa.regulatory_network.txt.gz :: HTTPSConnectionPool(host='plantregmap.cbi.pku.edu.cn', port=443): Max retries exceeded with url: /download/RegulatoryNetwork/Osa.regulatory_network.txt.gz (Caused by ConnectTi"
+      },
+      {
+        "source": "PlantRegMap",
+        "url": "https://plantregmap.cbi.pku.edu.cn/download.php?species=Osa",
+        "error": "fetch failed after 1 retries: https://plantregmap.cbi.pku.edu.cn/download.php?species=Osa :: HTTPSConnectionPool(host='plantregmap.cbi.pku.edu.cn', port=443): Max retries exceeded with url: /download.php?species=Osa (Caused by ConnectTimeoutError(<HTTPSConnection(host='plantregmap.cbi.pku.edu.cn', p"
+      },
+      {
+        "source": "KEGG osa",
+        "status": "ok",
+        "n_gene_pathway_links": 14277
+      },
+      {
+        "source": "NCBI OSNPB-alias GeneID bridge (for KEGG)",
+        "status": "ok",
+        "n_mapped_seed_genes": 170,
+        "n_seed_kegg_links": 76
+      },
+      {
+        "source": "PlantTFDB UniProt bridge",
+        "status": "ok",
+        "n_seed_tf_via_bridge": 1,
+        "n_tf_uniprot_accessions": 665
+      }
+    ],
+    "retrieved_at": "2026-12-13T07:50:26.629047+00:00"
+  },
+  "graph_stats": {
+    "n_nodes": 1135,
+    "n_edges": 1575,
+    "nodes_by_type": {
+      "protein": 830,
+      "gene": 249,
+      "pathway": 42,
+      "rice_genotype": 8,
+      "salt_stress_phenotype": 2,
+      "experimental_condition": 2,
+      "transcription_factor": 1,
+      "tissue": 1
+    },
+    "edges_by_type": {
+      "protein_interacts_with": 712,
+      "coexpressed_with": 322,
+      "gene_associated_with_salt_response": 250,
+      "encodes_protein": 213,
+      "gene_in_pathway": 76,
+      "genotype_exhibits_phenotype": 2
+    },
+    "edges_by_category": {
+      "functional_association": 499,
+      "coexpression": 322,
+      "differential_expression": 250,
+      "identifier_mapping": 213,
+      "experimental_direct": 213,
+      "pathway_annotation": 76,
+      "curated_phenotype": 2
+    },
+    "n_directed_edges": 541,
+    "weakly_connected_components": 11
+  },
+  "graph_validation": {
+    "issues": [],
+    "valid": true,
+    "n_nodes": 1135,
+    "n_edges": 1575
+  },
+  "n_seed_genes": 250,
+  "n_candidate_paths": 4000,
+  "pu_positive_paths": 256,
+  "cross_dataset": "Single primary dataset integrated. GEO search results in reports/dataset_discovery_geo_search.json; a second dataset was NOT integrated unless verified - see final_report limitations.",
+  "software_versions": {
+    "python": "3.13.12",
+    "numpy": "2.4.5",
+    "pandas": "3.0.5"
+  }
+}

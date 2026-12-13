@@ -1,0 +1,112 @@
+{
+  "release": "SALT-GRN 1.0.0",
+  "generated_at": "2026-12-13T08:09:27.703160+00:00",
+  "python": "3.13.12",
+  "libraries": {
+    "numpy": "2.4.5",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1",
+    "torch": "2.14.0+cu130"
+  },
+  "random_seed": 42,
+  "torch_geometric": "not used (pure-PyTorch hetero R-GCN; graph exported as plain dict)",
+  "networkx": "not used (dict graph + numpy layout)",
+  "primary_dataset": {
+    "accession": "GSE79043",
+    "platform": "GPL8852",
+    "pmid": "27200040",
+    "doi": "10.3389/fpls.2016.00567",
+    "download": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE79nnn/GSE79043/suppl/GSE79043_RAW.tar"
+  },
+  "validation_dataset": {
+    "accession": "GSE331250",
+    "platform": "GPL6864",
+    "download": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE331nnn/GSE331250/suppl/GSE331250_RAW.tar"
+  },
+  "excluded_raw_downloads_note": "data/raw/** (GEO tars, extracted FE files, API cache) excluded from zip; re-download via URLs above; API cache regenerates automatically.",
+  "checksums_sha256": {
+    "data/processed/dataset_manifest.json": {
+      "sha256": "5424f3409b3035656fa925f356c618f10d232feb19449485aab8a8bc8dd66657",
+      "bytes": 3696
+    },
+    "data/processed/differential_expression.csv": {
+      "sha256": "bf55585a50d6df83877aaa1c25ba058945c7d2dff5233b89f8e2bb5a6e2928ce",
+      "bytes": 57083837
+    },
+    "data/processed/gene_expression_matrix.csv": {
+      "sha256": "eba3aa0b7c2f3a10b001346859c0d9d9c496c4aa896e0e80094047626af337d9",
+      "bytes": 25574868
+    },
+    "data/processed/sample_metadata.csv": {
+      "sha256": "cd4fbefdda9560ee7e8cf8764df4248c04e9c8b1a2c151d145024867989b6282",
+      "bytes": 14712
+    },
+    "data/processed/genotype_metadata.csv": {
+      "sha256": "605d386b337ef63080f9a5d5dcfddd44f35bdb4a775e535aa8f750ce5478968b",
+      "bytes": 2270
+    },
+    "data/processed/identifier_mapping.csv": {
+      "sha256": "1a4fc12574f3fa5377e6d50a8af797bd4e838a2f1acf1a8ef43c33ca5159c3d6",
+      "bytes": 3596326
+    },
+    "data/processed/string_interactions.csv": {
+      "sha256": "d54a21b47a8e1ca2a24a69a6ccbcd6863c4a292be06f4d14bfc972c7c88126bb",
+      "bytes": 122314
+    },
+    "data/processed/pathway_annotations.csv": {
+      "sha256": "7f10719608e790c3c715a6f9ad6756aba26f3f817939687bc2a930a431eb8e44",
+      "bytes": 12136
+    },
+    "data/processed/candidate_paths.json": {
+      "sha256": "58f8c84a2c53da290f83e7a763f56ddc9504ff74f36558ad92b4a88226bd23b4",
+      "bytes": 4512029
+    },
+    "data/processed/candidate_path_features.csv": {
+      "sha256": "38c4ba4f0661077205642580c2d2a33028f514e766ea199b9f11481bb2e28b17",
+      "bytes": 574969
+    },
+    "data/networks/heterogeneous_graph.pt": {
+      "sha256": "3a1e1460ba19fec82bf1549d623d74ecb6606a5bda13d330a38c26faf3e6fcb4",
+      "bytes": 144597
+    },
+    "data/networks/graph_statistics.json": {
+      "sha256": "6110c2fab0303db247b49cda33e0be6c4ed3cf6ebf3f7fd3cf6cb7af1cad7255",
+      "bytes": 797
+    },
+    "reports/candidate_regulators/candidate_master_regulators.csv": {
+      "sha256": "bcb675ee0f62faeadc30a3fbf67e9a9bb10428c2685ef859d759b3c9cef64808",
+      "bytes": 39484
+    },
+    "reports/candidate_regulators/candidate_path_ranking.csv": {
+      "sha256": "0e3f3dc8bf2d036ae20765beee1d115a077fc0dc5607132df546f4f21c8806fc",
+      "bytes": 690263
+    },
+    "reports/candidate_regulators/priority_followup_dossier.md": {
+      "sha256": "32cd5c80470ec144eee5915ccb0d55e57aec736813fc4d6bc80a708b42b74dc4",
+      "bytes": 9015
+    },
+    "reports/tables/evaluation_metrics.csv": {
+      "sha256": "1ae9ec13d192d8db7879f2dc11a37dbf4911ee0803701f7881f7d47d6435d0bd",
+      "bytes": 3721
+    },
+    "reports/tables/gnn_tuning_sweep.csv": {
+      "sha256": "d505031d166f55aaf0b5ede25b55210b1cee03f17ac309cc751425d3bae16cce",
+      "bytes": 1690
+    },
+    "reports/tables/cross_dataset_overlap_gse331250.csv": {
+      "sha256": "0fa4862a30bf78bc12f0dc2d7074bdd6cb5592ad8fe571cefc5bce85945f0219",
+      "bytes": 2946
+    },
+    "reports/final_report/final_research_report.md": {
+      "sha256": "a8dadc7320a84b875a94f86621e4ba7e9b7d6aa6170d3772f5609b7e46f5e3be",
+      "bytes": 24219
+    }
+  },
+  "config_files": [
+    "config/config.yaml",
+    "config/datasets.yaml",
+    "config/thresholds.yaml"
+  ]
+}

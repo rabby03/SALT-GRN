@@ -1,0 +1,14 @@
+{
+  "n_top20_regulators_replicated": 5,
+  "replicated_regulators": [
+    "Os03g0663400",
+    "Os03g0168200",
+    "Os01g0642200",
+    "Os02g0612900",
+    "Os08g0133100"
+  ],
+  "mean_fraction_top100_path_genes_replicated": 0.04833333333333333,
+  "paths_all_mapped_genes_replicated": 0,
+  "note": "Replication = GSE331250 FDR<0.05 with sign concordant to GSE79043 pooled salt direction, in >=1 of FL478/Hassawi/Nonabokra/IR29.",
+  "caveat": "Partner proteins without STRING seed-gene mapping cannot be gene-checked; counted separately as unmapped."
+}

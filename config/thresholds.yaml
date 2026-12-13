@@ -1,0 +1,31 @@
+differential_expression:
+  fdr: 0.05
+  abs_log2fc: 0.0   # ranking uses full statistics; significance = FDR only
+string:
+  primary_score: 0.700
+  sensitivity_scores: [0.400, 0.700, 0.900]
+  max_partners_per_seed: 10
+  expansion_rounds: 1
+  max_network_size: 3000
+coexpression:
+  min_abs_corr: 0.85
+  top_k_per_seed: 5
+paths:
+  min_length: 2
+  max_length: 5
+  max_paths_per_source: 60
+  max_paths_total: 4000
+  min_confidence: 0.20
+causal:
+  alpha: 0.01
+  max_conditioning_size: 2
+  bootstrap_reps: 20
+model:
+  # Tuned 2026-12-13 sweep (reports/tables/gnn_tuning_sweep.csv, gene-disjoint seed42):
+  # hidden128/lr2e-3/ep150 AUROC_PU=0.948 AUPRC_PU=0.533 vs orig 0.913/0.251.
+  hidden_dim: 128
+  path_hidden_dim: 128
+  epochs: 150
+  lr: 0.002
+  weight_decay: 0.0001
+  seeds: [42, 43, 44]

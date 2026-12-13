@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "SALT-GRN: Causal Multi-Omics Graph Learning for Discovering Salt-Tolerance Gene Regulatory Networks in Bangladeshi Rice Varieties"
+message: "Please cite the SALT-GRN software and the primary dataset paper (Hossain et al. 2016, PMID 27200040)"
+authors:
+  - name: "SALT-GRN contributors (TBD)"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: "MIT (code); data subject to source database terms (NCBI GEO, STRING, KEGG, QuickGO)"
+keywords: ["rice", "salinity", "gene regulatory network", "graph neural network", "Oryza sativa", "Bangladesh"]
+references:
+  - title: "Trait Specific Expression Profiling of Salt Stress Responsive Genes in Diverse Rice Genotypes as Determined by Modified Significance Analysis of Microarrays"
+    authors: [{family: Hossain, given: MR}, {family: Bassel, given: GW}, {family: Pritchard, given: J}, {family: Sharma, given: GP}, {family: Ford-Lloyd, given: BV}]
+    year: 2016
+    journal: "Frontiers in Plant Science"
+    doi: "10.3389/fpls.2016.00567"
+    identifiers: [{type: pubmed, value: "27200040"}]

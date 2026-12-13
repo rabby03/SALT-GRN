@@ -1,0 +1,790 @@
+[
+  {
+    "path_id": "P01852",
+    "source_gene": "Os01g0759200",
+    "target": "Os03g0310400",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "Os01g0187400",
+      "Os03g0310400"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "39947.Q5SNE1-39947.Q6K3D4",
+      "Os01g0187400-Os03g0310400"
+    ],
+    "confidence_geomean": 0.9284198917729516,
+    "model_score": 0.9991180300712585,
+    "ablation_drops": {
+      "transcriptomics": 0.9391180300712585,
+      "string": 0.9157846967379252,
+      "topology": 0.8424513634045918,
+      "annotation": 0.21911803007125852,
+      "evidence": 0.8991180300712586,
+      "context": 0.21911803007125852
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01852: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q5SNE1 -> Os01g0187400 -> Os03g0310400 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01851",
+    "source_gene": "Os01g0759200",
+    "target": "Os06g0136000",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "Os01g0187400",
+      "Os06g0136000"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "39947.Q5SNE1-39947.Q6K3D4",
+      "Os01g0187400-Os06g0136000"
+    ],
+    "confidence_geomean": 0.9288851721267236,
+    "model_score": 0.9990990161895752,
+    "ablation_drops": {
+      "transcriptomics": 0.9390990161895751,
+      "string": 0.9090990161895752,
+      "topology": 0.8224323495229086,
+      "annotation": 0.08243234952290857,
+      "evidence": 0.8990990161895752,
+      "context": 0.08243234952290857
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01851: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q5SNE1 -> Os01g0187400 -> Os06g0136000 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01849",
+    "source_gene": "Os01g0759200",
+    "target": "Os03g0410300",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "Os01g0187400",
+      "Os03g0410300"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "39947.Q5SNE1-39947.Q6K3D4",
+      "Os01g0187400-Os03g0410300"
+    ],
+    "confidence_geomean": 0.9291383535016726,
+    "model_score": 0.9990609288215637,
+    "ablation_drops": {
+      "transcriptomics": 0.9390609288215637,
+      "string": 0.8957275954882304,
+      "topology": 0.8090609288215638,
+      "annotation": 0.20906092882156369,
+      "evidence": 0.8790609288215637,
+      "context": 0.20906092882156369
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01849: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q5SNE1 -> Os01g0187400 -> Os03g0410300 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01848",
+    "source_gene": "Os01g0759200",
+    "target": "Os12g0147800",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "Os01g0187400",
+      "Os12g0147800"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "39947.Q5SNE1-39947.Q6K3D4",
+      "Os01g0187400-Os12g0147800"
+    ],
+    "confidence_geomean": 0.9298486135798871,
+    "model_score": 0.9990481734275818,
+    "ablation_drops": {
+      "transcriptomics": 0.9390481734275817,
+      "string": 0.8857148400942485,
+      "topology": 0.8390481734275818,
+      "annotation": 0.1523815067609151,
+      "evidence": 0.8623815067609151,
+      "context": 0.1523815067609151
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01848: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q5SNE1 -> Os01g0187400 -> Os12g0147800 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01854",
+    "source_gene": "Os01g0759200",
+    "target": "Os01g0135700",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q5ZCK5",
+      "Os01g0135700"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5ZCK5",
+      "39947.Q5ZCK5-39947.Q6K3D4"
+    ],
+    "confidence_geomean": 0.9293472363107793,
+    "model_score": 0.9989725351333618,
+    "ablation_drops": {
+      "transcriptomics": 0.9189725351333619,
+      "string": 0.9623058684666952,
+      "topology": 0.7923058684666952,
+      "annotation": 0.2323058684666951,
+      "evidence": 0.9289725351333618,
+      "context": 0.2323058684666951
+    },
+    "dominant_feature_group": "string",
+    "explanation": "Path P01854: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q5ZCK5 -> Os01g0135700 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'string' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P00098",
+    "source_gene": "Os01g0107000",
+    "target": "Os01g0759200",
+    "nodes": [
+      "Os01g0107000",
+      "Os01g0187400",
+      "39947.Q5SNE1",
+      "39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "Os01g0759200"
+    ],
+    "relationship_types": [
+      "coexpressed_with",
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "39947.Q5SNE1-39947.Q6K3D4",
+      "Os01g0107000-Os01g0187400"
+    ],
+    "confidence_geomean": 0.9199233762424186,
+    "model_score": 0.998786985874176,
+    "ablation_drops": {
+      "transcriptomics": 0.9521203192075094,
+      "string": 0.9654536525408427,
+      "topology": 0.8187869858741761,
+      "annotation": 0.07878698587417599,
+      "evidence": 0.9121203192075094,
+      "context": 0.07878698587417599
+    },
+    "dominant_feature_group": "string",
+    "explanation": "Path P00098: Os01g0107000 -> Os01g0187400 -> 39947.Q5SNE1 -> 39947.Q6K3D4 -> 39947.Q5JLQ9 -> Os01g0759200 [coexpressed_with; encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'string' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01853",
+    "source_gene": "Os01g0759200",
+    "target": "Os01g0107000",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "Os01g0187400",
+      "Os01g0107000"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "39947.Q5SNE1-39947.Q6K3D4",
+      "Os01g0107000-Os01g0187400"
+    ],
+    "confidence_geomean": 0.9199233762424185,
+    "model_score": 0.9987618923187256,
+    "ablation_drops": {
+      "transcriptomics": 0.952095225652059,
+      "string": 0.9420952256520589,
+      "topology": 0.8187618923187256,
+      "annotation": 0.12209522565205888,
+      "evidence": 0.9120952256520589,
+      "context": 0.12209522565205888
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01853: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q5SNE1 -> Os01g0187400 -> Os01g0107000 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P00435",
+    "source_gene": "Os01g0202900",
+    "target": "Os01g0759200",
+    "nodes": [
+      "Os01g0202900",
+      "39947.Q0JPT5",
+      "39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "Os01g0759200"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0JPT5",
+      "39947.Q0JPT5-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4"
+    ],
+    "confidence_geomean": 0.9245340042865007,
+    "model_score": 0.9985834360122681,
+    "ablation_drops": {
+      "transcriptomics": 0.938583436012268,
+      "string": 0.968583436012268,
+      "topology": 0.7319167693456015,
+      "annotation": 0.1652501026789347,
+      "evidence": 0.8985834360122681,
+      "context": 0.1652501026789347
+    },
+    "dominant_feature_group": "string",
+    "explanation": "Path P00435: Os01g0202900 -> 39947.Q0JPT5 -> 39947.Q6K3D4 -> 39947.Q5JLQ9 -> Os01g0759200 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'string' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P00439",
+    "source_gene": "Os01g0202900",
+    "target": "Os03g0194500",
+    "nodes": [
+      "Os01g0202900",
+      "39947.Q0JPT5",
+      "39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "Os01g0759200",
+      "Os03g0194500"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0JPT5",
+      "39947.Q0JPT5-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "Os01g0759200-Os03g0194500"
+    ],
+    "confidence_geomean": 0.9093773920174503,
+    "model_score": 0.9985706806182861,
+    "ablation_drops": {
+      "transcriptomics": 0.9452373472849528,
+      "string": 0.9285706806182861,
+      "topology": 0.8385706806182861,
+      "annotation": 0.1985706806182861,
+      "evidence": 0.9252373472849528,
+      "context": 0.1985706806182861
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P00439: Os01g0202900 -> 39947.Q0JPT5 -> 39947.Q6K3D4 -> 39947.Q5JLQ9 -> Os01g0759200 -> Os03g0194500 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01845",
+    "source_gene": "Os01g0759200",
+    "target": "Os12g0136500",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q0ITI9",
+      "Os11g0249900",
+      "Os12g0136500"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0ITI9",
+      "39947.Q0ITI9-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "Os11g0249900-Os12g0136500"
+    ],
+    "confidence_geomean": 0.904005373844174,
+    "model_score": 0.9985029697418213,
+    "ablation_drops": {
+      "transcriptomics": 0.9351696364084879,
+      "string": 0.945169636408488,
+      "topology": 0.825169636408488,
+      "annotation": 0.05516963640848793,
+      "evidence": 0.9285029697418212,
+      "context": 0.05516963640848793
+    },
+    "dominant_feature_group": "string",
+    "explanation": "Path P01845: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q0ITI9 -> Os11g0249900 -> Os12g0136500 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.999; largest ablation drop from 'string' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01850",
+    "source_gene": "Os01g0759200",
+    "target": "Os06g0608500",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "Os01g0187400",
+      "Os06g0608500"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q5SNE1",
+      "39947.Q5SNE1-39947.Q6K3D4",
+      "Os01g0187400-Os06g0608500"
+    ],
+    "confidence_geomean": 0.9291190588712819,
+    "model_score": 0.9984569549560547,
+    "ablation_drops": {
+      "transcriptomics": 0.9384569549560546,
+      "string": 0.8751236216227214,
+      "topology": 0.8284569549560546,
+      "annotation": 0.18179028828938804,
+      "evidence": 0.891790288289388,
+      "context": 0.18179028828938804
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01850: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q5SNE1 -> Os01g0187400 -> Os06g0608500 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01844",
+    "source_gene": "Os01g0759200",
+    "target": "Os11g0249900",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q0ITI9",
+      "Os11g0249900"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0ITI9",
+      "39947.Q0ITI9-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4"
+    ],
+    "confidence_geomean": 0.8983300630061434,
+    "model_score": 0.9984319806098938,
+    "ablation_drops": {
+      "transcriptomics": 0.9484319806098938,
+      "string": 0.9584319806098938,
+      "topology": 0.7617653139432271,
+      "annotation": 0.18509864727656045,
+      "evidence": 0.8850986472765605,
+      "context": 0.18509864727656045
+    },
+    "dominant_feature_group": "string",
+    "explanation": "Path P01844: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q0ITI9 -> Os11g0249900 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'string' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P00438",
+    "source_gene": "Os01g0202900",
+    "target": "Os12g0136500",
+    "nodes": [
+      "Os01g0202900",
+      "39947.Q0JPT5",
+      "39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "Os01g0759200",
+      "Os12g0136500"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0JPT5",
+      "39947.Q0JPT5-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "Os01g0759200-Os12g0136500"
+    ],
+    "confidence_geomean": 0.9109783197180985,
+    "model_score": 0.9984252452850342,
+    "ablation_drops": {
+      "transcriptomics": 0.9584252452850341,
+      "string": 0.9350919119517008,
+      "topology": 0.8284252452850341,
+      "annotation": 0.1450919119517008,
+      "evidence": 0.9284252452850341,
+      "context": 0.1450919119517008
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P00438: Os01g0202900 -> 39947.Q0JPT5 -> 39947.Q6K3D4 -> 39947.Q5JLQ9 -> Os01g0759200 -> Os12g0136500 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01834",
+    "source_gene": "Os01g0759200",
+    "target": "Os04g0590600",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q7XDK0",
+      "Os10g0469000",
+      "Os04g0590600"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q7XDK0",
+      "39947.Q7XDK0-39947.Q6K3D4",
+      "Os04g0590600-Os10g0469000"
+    ],
+    "confidence_geomean": 0.9010731470389298,
+    "model_score": 0.9983691573143005,
+    "ablation_drops": {
+      "transcriptomics": 0.9417024906476339,
+      "string": 0.9283691573143005,
+      "topology": 0.7883691573143006,
+      "annotation": 0.11170249064763382,
+      "evidence": 0.9217024906476339,
+      "context": 0.11170249064763382
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01834: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q7XDK0 -> Os10g0469000 -> Os04g0590600 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01846",
+    "source_gene": "Os01g0759200",
+    "target": "Os07g0498800",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q0ITI9",
+      "Os11g0249900",
+      "Os07g0498800"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0ITI9",
+      "39947.Q0ITI9-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "Os07g0498800-Os11g0249900"
+    ],
+    "confidence_geomean": 0.8977243426618282,
+    "model_score": 0.9983471632003784,
+    "ablation_drops": {
+      "transcriptomics": 0.9483471632003784,
+      "string": 0.9316804965337118,
+      "topology": 0.8016804965337118,
+      "annotation": 0.031680496533711744,
+      "evidence": 0.9083471632003784,
+      "context": 0.031680496533711744
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01846: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q0ITI9 -> Os11g0249900 -> Os07g0498800 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01843",
+    "source_gene": "Os01g0759200",
+    "target": "Os01g0202900",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q0JPT5",
+      "Os01g0202900"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0JPT5",
+      "39947.Q0JPT5-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4"
+    ],
+    "confidence_geomean": 0.9245340042865007,
+    "model_score": 0.9980636239051819,
+    "ablation_drops": {
+      "transcriptomics": 0.9380636239051818,
+      "string": 0.9480636239051818,
+      "topology": 0.7247302905718486,
+      "annotation": 0.12139695723851518,
+      "evidence": 0.8947302905718486,
+      "context": 0.12139695723851518
+    },
+    "dominant_feature_group": "string",
+    "explanation": "Path P01843: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q0JPT5 -> Os01g0202900 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'string' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P00437",
+    "source_gene": "Os01g0202900",
+    "target": "Os07g0608800",
+    "nodes": [
+      "Os01g0202900",
+      "39947.Q0JPT5",
+      "39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "Os01g0759200",
+      "Os07g0608800"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0JPT5",
+      "39947.Q0JPT5-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "Os01g0759200-Os07g0608800"
+    ],
+    "confidence_geomean": 0.9118208645929573,
+    "model_score": 0.9978812336921692,
+    "ablation_drops": {
+      "transcriptomics": 0.9578812336921692,
+      "string": 0.9445479003588358,
+      "topology": 0.7845479003588358,
+      "annotation": 0.034547900358835815,
+      "evidence": 0.9345479003588358,
+      "context": 0.034547900358835815
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P00437: Os01g0202900 -> 39947.Q0JPT5 -> 39947.Q6K3D4 -> 39947.Q5JLQ9 -> Os01g0759200 -> Os07g0608800 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P01833",
+    "source_gene": "Os01g0759200",
+    "target": "Os08g0130300",
+    "nodes": [
+      "Os01g0759200",
+      "39947.Q5JLQ9",
+      "39947.Q6K3D4",
+      "39947.Q7XDK0",
+      "Os10g0469000",
+      "Os08g0130300"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q7XDK0",
+      "39947.Q7XDK0-39947.Q6K3D4",
+      "Os08g0130300-Os10g0469000"
+    ],
+    "confidence_geomean": 0.896735401618859,
+    "model_score": 0.997706413269043,
+    "ablation_drops": {
+      "transcriptomics": 0.9477064132690429,
+      "string": 0.9310397466023763,
+      "topology": 0.787706413269043,
+      "annotation": 0.08437307993570964,
+      "evidence": 0.9377064132690429,
+      "context": 0.08437307993570964
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P01833: Os01g0759200 -> 39947.Q5JLQ9 -> 39947.Q6K3D4 -> 39947.Q7XDK0 -> Os10g0469000 -> Os08g0130300 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P02034",
+    "source_gene": "Os01g0759500",
+    "target": "Os01g0759200",
+    "nodes": [
+      "Os01g0759500",
+      "Os10g0469000",
+      "39947.Q7XDK0",
+      "39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "Os01g0759200"
+    ],
+    "relationship_types": [
+      "coexpressed_with",
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "39947.Q7XDK0",
+      "39947.Q7XDK0-39947.Q6K3D4",
+      "Os01g0759500-Os10g0469000"
+    ],
+    "confidence_geomean": 0.9053604303619255,
+    "model_score": 0.9976525902748108,
+    "ablation_drops": {
+      "transcriptomics": 0.9443192569414774,
+      "string": 0.9376525902748107,
+      "topology": 0.7843192569414774,
+      "annotation": 0.09431925694147747,
+      "evidence": 0.9543192569414775,
+      "context": 0.09431925694147747
+    },
+    "dominant_feature_group": "evidence",
+    "explanation": "Path P02034: Os01g0759500 -> Os10g0469000 -> 39947.Q7XDK0 -> 39947.Q6K3D4 -> 39947.Q5JLQ9 -> Os01g0759200 [coexpressed_with; encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'evidence' group. This is a computational prioritization, not causal proof."
+  },
+  {
+    "path_id": "P00436",
+    "source_gene": "Os01g0202900",
+    "target": "Os05g0354300",
+    "nodes": [
+      "Os01g0202900",
+      "39947.Q0JPT5",
+      "39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "Os01g0759200",
+      "Os05g0354300"
+    ],
+    "relationship_types": [
+      "encodes_protein",
+      "protein_interacts_with",
+      "protein_interacts_with",
+      "encodes_protein",
+      "coexpressed_with"
+    ],
+    "evidence_category": "protein_association_experimental",
+    "evidence_refs": [
+      "39947.Q0JPT5",
+      "39947.Q0JPT5-39947.Q6K3D4",
+      "39947.Q5JLQ9",
+      "39947.Q5JLQ9-39947.Q6K3D4",
+      "Os01g0759200-Os05g0354300"
+    ],
+    "confidence_geomean": 0.913420771743709,
+    "model_score": 0.9976390600204468,
+    "ablation_drops": {
+      "transcriptomics": 0.9576390600204467,
+      "string": 0.9376390600204467,
+      "topology": 0.7909723933537801,
+      "annotation": 0.04763906002044682,
+      "evidence": 0.9443057266871134,
+      "context": 0.04763906002044682
+    },
+    "dominant_feature_group": "transcriptomics",
+    "explanation": "Path P00436: Os01g0202900 -> 39947.Q0JPT5 -> 39947.Q6K3D4 -> 39947.Q5JLQ9 -> Os01g0759200 -> Os05g0354300 [encodes_protein; protein_interacts_with; protein_interacts_with; encodes_protein; coexpressed_with]; evidence category protein_association_experimental; score 0.998; largest ablation drop from 'transcriptomics' group. This is a computational prioritization, not causal proof."
+  }
+]

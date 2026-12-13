@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+requests
+PyYAML
+torch
+pytest
+# NOTE: torch_geometric is OPTIONAL - the heterogeneous GNN is implemented in pure
+# PyTorch (models/hetero_gnn.py) and the graph is exported as a plain dict with
+# PyG-style fields. Install torch_geometric only if you want the PyG Data objects.
+# xgboost is optional (auto-detected in models/baselines.py).
