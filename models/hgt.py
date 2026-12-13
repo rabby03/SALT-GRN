@@ -7,8 +7,8 @@ training loop can be reused unchanged:
 Faithful core of HGT:
   - node-type-specific input projections to a common hidden dimension;
   - per-relation (meta-relation) query/key/value projections, multi-head attention
-    softmaxed over incoming neighbours of the same relation per destination node
-    (per-relation softmax simplification of HGT's joint softmax);
+    over incoming neighbours per destination node: per-relation softmax by default,
+    or joint softmax across all relations when joint_softmax=True (true HGT);
   - learnable per-relation prior scalar (mu_rel) scaling attention logits;
   - edge-type embeddings added to messages;
   - residual connections + LayerNorm between layers.
@@ -23,12 +23,13 @@ from models.hetero_gnn import UNDIRECTED_RELS
 
 
 class HGTLayer(nn.Module):
-    def __init__(self, hidden_dim, n_relations, n_heads=4, dropout=0.3):
+    def __init__(self, hidden_dim, n_relations, n_heads=4, dropout=0.3, joint_softmax=False):
         super().__init__()
         assert hidden_dim % n_heads == 0
         self.hidden_dim = hidden_dim
         self.n_heads = n_heads
         self.head_dim = hidden_dim // n_heads
+        self.joint_softmax = joint_softmax
         self.q = nn.ModuleList([nn.Linear(hidden_dim, hidden_dim) for _ in range(n_relations)])
         self.k = nn.ModuleList([nn.Linear(hidden_dim, hidden_dim) for _ in range(n_relations)])
         self.v = nn.ModuleList([nn.Linear(hidden_dim, hidden_dim) for _ in range(n_relations)])
@@ -41,6 +42,8 @@ class HGTLayer(nn.Module):
     def forward(self, h, src, dst, etype):
         agg = torch.zeros_like(h)
         if src.shape[0]:
+            # per-relation Q/K/V and attention logits
+            parts = []  # (ri, s_idx, d_idx, v, scores)
             for ri in range(len(self.q)):
                 m = etype == ri
                 if not bool(m.any()):
@@ -50,11 +53,25 @@ class HGTLayer(nn.Module):
                 k = self.k[ri](h[s_idx]).view(-1, self.n_heads, self.head_dim)
                 v = self.v[ri](h[s_idx]).view(-1, self.n_heads, self.head_dim)
                 scores = (q * k).sum(dim=-1) / (self.head_dim ** 0.5) * self.mu_rel[ri]
-                scores = scores.clamp(-20.0, 20.0)
-                w = torch.exp(scores)
+                parts.append((ri, s_idx, d_idx, v, scores.clamp(-20.0, 20.0)))
+            if self.joint_softmax and parts:
+                # true HGT: one softmax over ALL incoming edges per destination/head
+                all_scores = torch.cat([p[4] for p in parts], dim=0)
+                all_dst = torch.cat([p[2] for p in parts], dim=0)
                 denom = torch.zeros(h.shape[0], self.n_heads, device=h.device)
-                denom.index_add_(0, d_idx, w)
-                w = w / denom[d_idx].clamp(min=1e-12)
+                denom.index_add_(0, all_dst, torch.exp(all_scores))
+                all_w = torch.exp(all_scores) / denom[all_dst].clamp(min=1e-12)
+                weights, off = [], 0
+                for ri, s_idx, d_idx, v, sc in parts:
+                    weights.append(all_w[off:off + len(d_idx)]); off += len(d_idx)
+            else:
+                weights = []
+                for ri, s_idx, d_idx, v, sc in parts:
+                    w = torch.exp(sc)
+                    denom = torch.zeros(h.shape[0], self.n_heads, device=h.device)
+                    denom.index_add_(0, d_idx, w)
+                    weights.append(w / denom[d_idx].clamp(min=1e-12))
+            for (ri, s_idx, d_idx, v, sc), w in zip(parts, weights):
                 # per-destination weighted sum per head, then concat heads
                 weighted = torch.zeros(h.shape[0], self.n_heads, self.head_dim, device=h.device)
                 weighted.index_add_(0, d_idx, w.unsqueeze(-1) * v)
@@ -69,12 +86,13 @@ class HGTLayer(nn.Module):
 
 
 class HGTEncoder(nn.Module):
-    def __init__(self, in_dim, hidden_dim, n_node_types, relation_names, n_layers=2, n_heads=4, dropout=0.3):
+    def __init__(self, in_dim, hidden_dim, n_node_types, relation_names, n_layers=2, n_heads=4, dropout=0.3, joint_softmax=False):
         super().__init__()
         self.relations = relation_names
         self.type_proj = nn.ModuleList([nn.Linear(in_dim, hidden_dim) for _ in range(n_node_types)])
         self.type_emb = nn.Embedding(n_node_types, hidden_dim)
-        self.layers = nn.ModuleList([HGTLayer(hidden_dim, len(relation_names), n_heads=n_heads, dropout=dropout)
+        self.layers = nn.ModuleList([HGTLayer(hidden_dim, len(relation_names), n_heads=n_heads, dropout=dropout,
+                                              joint_softmax=joint_softmax)
                                      for _ in range(n_layers)])
         self.n_layers = n_layers
         self.dropout_p = dropout
@@ -112,11 +130,13 @@ class HGTEncoder(nn.Module):
 class PathGNNHGT(torch.nn.Module):
     """HGT node encoder + existing attention PathEncoder (identical head to PathGNN)."""
     def __init__(self, in_dim, hidden_dim, n_features, relation_names, n_node_types,
-                 path_hidden=64, n_heads=4, n_layers=2, dropout=0.3, use_attention=True):
+                 path_hidden=64, n_heads=4, n_layers=2, dropout=0.3, use_attention=True, joint_softmax=False):
         super().__init__()
         from models.path_encoder import PathEncoder
         self.gnn = HGTEncoder(in_dim, hidden_dim, n_node_types, relation_names,
-                              n_layers=n_layers, n_heads=n_heads, dropout=dropout)
+                              n_layers=n_layers, n_heads=n_heads, dropout=dropout,
+                              joint_softmax=joint_softmax)
+        self.joint_softmax = joint_softmax
         self.path_enc = PathEncoder(path_hidden, n_features, len(relation_names),
                                     dropout=dropout, use_attention=use_attention)
         self.use_edge_confidence = False
